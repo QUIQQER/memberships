@@ -101,7 +101,7 @@
 <pl><![CDATA[Przypomnienie o potwierdzeniu rezygnacji po X dniach]]></pl>
         </locale>
         <locale name="settings.cancelReminderDays.description" html="true">
-<pl><![CDATA[Liczba <b>dni</b>, po których członkowie otrzymują e-mail z przypomnieniem o niepotwierdzonych rezygnacjach. Jeśli rezygnacja nie zostanie potwierdzona przed wygaśnięciem linku, członkostwo jest automatycznie kontynuowane.<br/><br/>Wartość <b>0</b> oznacza, że przypomnienie <b>nie</b> jest wysyłane.]]></pl>
+<pl><![CDATA[Liczba <b>dni</b>, po których członkowie otrzymują e-mail z przypomnieniem o niepotwierdzonych rezygnacjach. Po wygaśnięciu linku rezygnacja pozostaje niepotwierdzona.<br/><br/>Wartość <b>0</b> oznacza, że przypomnienie <b>nie</b> jest wysyłane.]]></pl>
         </locale>
 
         <locale name="settings.dateformat.title">
@@ -816,7 +816,7 @@
 
 <!-- Templates -->
         <locale name="templates.mail.startcancel.subject">
-<pl><![CDATA[Rezygnacja z Twojego członkostwa]]></pl>
+<pl><![CDATA[Potwierdź rezygnację z członkostwa]]></pl>
         </locale>
         <locale name="templates.mail.startcancel.body" html="true">
 <pl><![CDATA[<h1>Dzień dobry, [name]!</h1><p>Złożono rezygnację z Twojego członkostwa <b>[membershipTitle]</b> ze skutkiem na dzień <b>[endDate]</b>. Aby ją potwierdzić, otwórz poniższy link:<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>Rezygnacja zostanie uznana za doręczoną i skuteczną dopiero po potwierdzeniu za pomocą powyższego linku.</p>]]></pl>
@@ -833,8 +833,11 @@
         <locale name="templates.mail.expired.body" html="true">
 <pl><![CDATA[<h1>Dzień dobry, [name]!</h1><p>Twoje członkostwo <b>[membershipTitle]</b> wygasło automatycznie dnia <b>[endDate]</b>.</p>]]></pl>
         </locale>
+        <locale name="templates.mail.cancelled.subject">
+<pl><![CDATA[Twoje członkostwo dobiegło końca]]></pl>
+        </locale>
         <locale name="templates.mail.cancelled.body" html="true">
-<pl><![CDATA[<h1>Dzień dobry, [name]!</h1><p>Twoje członkostwo <b>[membershipTitle]</b> wygasło dnia <b>[endDate]</b> w wyniku rezygnacji z dnia [cancelDate].</p>]]></pl>
+<pl><![CDATA[<h1>Dzień dobry, [name]!</h1><p>Twoje członkostwo <b>[membershipTitle]</b> zakończyło się <b>[endDate]</b>.</p>]]></pl>
         </locale>
         <locale name="templates.mail.autoextend.subject" html="true">
 <pl><![CDATA[Automatyczne przedłużenie Twojego członkostwa]]></pl>
@@ -858,7 +861,7 @@
 <pl><![CDATA[Rezygnacja z Twojego członkostwa — oczekiwanie na potwierdzenie]]></pl>
         </locale>
         <locale name="templates.mail.confirmcancel_reminder.body">
-<pl><![CDATA[<h1>Dzień dobry, [name]!</h1><p>Dnia <b>[cancelDate]</b> złożono rezygnację z Twojego członkostwa <b>[membershipTitle]</b>. Nie otrzymaliśmy jeszcze jej potwierdzenia.</p><p>Aby potwierdzić rezygnację, otwórz poniższy link:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Jeśli nie chcesz rezygnować z członkostwa, możesz zignorować ten e-mail. Członkostwo będzie automatycznie kontynuowane na dotychczasowych zasadach.</p>]]></pl>
+<pl><![CDATA[<h1>Dzień dobry, [name]!</h1><p>Dnia <b>[cancelDate]</b> złożono rezygnację z Twojego członkostwa <b>[membershipTitle]</b>. Nie otrzymaliśmy jeszcze jej potwierdzenia.</p><p>Aby potwierdzić rezygnację, otwórz poniższy link:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Jeśli chcesz zachować członkostwo, możesz zignorować tę wiadomość. Rezygnacja pozostanie niepotwierdzona.</p>]]></pl>
         </locale>
 
 <!-- CancelVerification -->

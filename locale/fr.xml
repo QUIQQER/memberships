@@ -101,7 +101,7 @@
 <fr><![CDATA[Rappel de confirmation de résiliation après X jours]]></fr>
         </locale>
         <locale name="settings.cancelReminderDays.description" html="true">
-<fr><![CDATA[Nombre de <b>jours</b> après lesquels les membres reçoivent un e-mail rappelant les confirmations de résiliation en attente. Si la résiliation n’est pas confirmée avant l’expiration du lien, l’adhésion se poursuit automatiquement.<br/><br/>La valeur <b>0</b> signifie qu’<b>aucun</b> rappel n’est envoyé.]]></fr>
+<fr><![CDATA[Nombre de <b>jours</b> après lesquels les membres reçoivent un e-mail rappelant les confirmations de résiliation en attente. Après l’expiration du lien, la résiliation reste en attente de confirmation.<br/><br/>La valeur <b>0</b> signifie qu’<b>aucun</b> rappel n’est envoyé.]]></fr>
         </locale>
 
         <locale name="settings.dateformat.title">
@@ -816,7 +816,7 @@
 
 <!-- Templates -->
         <locale name="templates.mail.startcancel.subject">
-<fr><![CDATA[Résiliation de votre adhésion]]></fr>
+<fr><![CDATA[Veuillez confirmer votre résiliation]]></fr>
         </locale>
         <locale name="templates.mail.startcancel.body" html="true">
 <fr><![CDATA[<h1>Bonjour [name] !</h1><p>La résiliation de votre adhésion <b>[membershipTitle]</b> à compter du <b>[endDate]</b> a été demandée. Pour la confirmer, ouvrez le lien suivant :<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>Votre résiliation ne sera considérée comme reçue et valable qu’après confirmation via le lien ci-dessus.</p>]]></fr>
@@ -833,8 +833,11 @@
         <locale name="templates.mail.expired.body" html="true">
 <fr><![CDATA[<h1>Bonjour [name] !</h1><p>Votre adhésion <b>[membershipTitle]</b> a expiré automatiquement le <b>[endDate]</b>.</p>]]></fr>
         </locale>
+        <locale name="templates.mail.cancelled.subject">
+<fr><![CDATA[Votre adhésion a pris fin]]></fr>
+        </locale>
         <locale name="templates.mail.cancelled.body" html="true">
-<fr><![CDATA[<h1>Bonjour [name] !</h1><p>Votre adhésion <b>[membershipTitle]</b> a pris fin le <b>[endDate]</b> à la suite de votre résiliation du [cancelDate].</p>]]></fr>
+<fr><![CDATA[<h1>Bonjour [name] !</h1><p>Votre adhésion <b>[membershipTitle]</b> a pris fin le <b>[endDate]</b>.</p>]]></fr>
         </locale>
         <locale name="templates.mail.autoextend.subject" html="true">
 <fr><![CDATA[Renouvellement automatique de votre adhésion]]></fr>
@@ -858,7 +861,7 @@
 <fr><![CDATA[Résiliation de votre adhésion : confirmation en attente]]></fr>
         </locale>
         <locale name="templates.mail.confirmcancel_reminder.body">
-<fr><![CDATA[<h1>Bonjour [name] !</h1><p>La résiliation de votre adhésion <b>[membershipTitle]</b> a été demandée le <b>[cancelDate]</b>. Nous n’avons pas encore reçu de confirmation.</p><p>Pour confirmer la résiliation, ouvrez le lien suivant :<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Si vous ne souhaitez pas résilier votre adhésion, vous pouvez ignorer cet e-mail. Votre adhésion se poursuivra automatiquement comme d’habitude.</p>]]></fr>
+<fr><![CDATA[<h1>Bonjour [name] !</h1><p>La résiliation de votre adhésion <b>[membershipTitle]</b> a été demandée le <b>[cancelDate]</b>. Nous n’avons pas encore reçu de confirmation.</p><p>Pour confirmer la résiliation, ouvrez le lien suivant :<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Si vous souhaitez conserver votre adhésion, vous pouvez ignorer cet e-mail. La résiliation restera en attente de confirmation.</p>]]></fr>
         </locale>
 
 <!-- CancelVerification -->

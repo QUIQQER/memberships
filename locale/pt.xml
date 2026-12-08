@@ -101,7 +101,7 @@
 <pt><![CDATA[Lembrete de confirmação de cancelamento após X dias]]></pt>
         </locale>
         <locale name="settings.cancelReminderDays.description" html="true">
-<pt><![CDATA[Número de <b>dias</b> após os quais os membros recebem um e-mail a lembrar as confirmações de cancelamento pendentes. Se o cancelamento não for confirmado antes de a ligação expirar, a adesão continua automaticamente.<br/><br/>O valor <b>0</b> significa que <b>não</b> é enviado qualquer lembrete.]]></pt>
+<pt><![CDATA[Número de <b>dias</b> após os quais os membros recebem um e-mail a lembrar as confirmações de cancelamento pendentes. Depois de a ligação expirar, o cancelamento continua por confirmar.<br/><br/>O valor <b>0</b> significa que <b>não</b> é enviado qualquer lembrete.]]></pt>
         </locale>
 
         <locale name="settings.dateformat.title">
@@ -816,7 +816,7 @@
 
 <!-- Templates -->
         <locale name="templates.mail.startcancel.subject">
-<pt><![CDATA[Cancelamento da sua adesão]]></pt>
+<pt><![CDATA[Confirme o cancelamento da sua adesão]]></pt>
         </locale>
         <locale name="templates.mail.startcancel.body" html="true">
 <pt><![CDATA[<h1>Olá, [name]!</h1><p>Foi solicitado o cancelamento da sua adesão <b>[membershipTitle]</b>, com efeitos a partir de <b>[endDate]</b>. Para confirmar o cancelamento, aceda à seguinte ligação:<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>O cancelamento só será considerado recebido e válido depois de ser confirmado através da ligação acima.</p>]]></pt>
@@ -833,8 +833,11 @@
         <locale name="templates.mail.expired.body" html="true">
 <pt><![CDATA[<h1>Olá, [name]!</h1><p>A sua adesão <b>[membershipTitle]</b> terminou automaticamente em <b>[endDate]</b>.</p>]]></pt>
         </locale>
+        <locale name="templates.mail.cancelled.subject">
+<pt><![CDATA[A sua adesão terminou]]></pt>
+        </locale>
         <locale name="templates.mail.cancelled.body" html="true">
-<pt><![CDATA[<h1>Olá, [name]!</h1><p>A sua adesão <b>[membershipTitle]</b> terminou em <b>[endDate]</b> devido ao cancelamento solicitado em [cancelDate].</p>]]></pt>
+<pt><![CDATA[<h1>Olá, [name]!</h1><p>A sua adesão <b>[membershipTitle]</b> terminou em <b>[endDate]</b>.</p>]]></pt>
         </locale>
         <locale name="templates.mail.autoextend.subject" html="true">
 <pt><![CDATA[Renovação automática da sua adesão]]></pt>
@@ -858,7 +861,7 @@
 <pt><![CDATA[Cancelamento da sua adesão: confirmação pendente]]></pt>
         </locale>
         <locale name="templates.mail.confirmcancel_reminder.body">
-<pt><![CDATA[<h1>Olá, [name]!</h1><p>Em <b>[cancelDate]</b> foi solicitado o cancelamento da sua adesão <b>[membershipTitle]</b>. Ainda não recebemos a confirmação.</p><p>Para confirmar o cancelamento, aceda à seguinte ligação:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Se não pretender cancelar a adesão, pode ignorar este e-mail. A adesão continuará automaticamente como até agora.</p>]]></pt>
+<pt><![CDATA[<h1>Olá, [name]!</h1><p>Em <b>[cancelDate]</b> foi solicitado o cancelamento da sua adesão <b>[membershipTitle]</b>. Ainda não recebemos a confirmação.</p><p>Para confirmar o cancelamento, aceda à seguinte ligação:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Se quiser manter a sua adesão, pode ignorar este e-mail. O cancelamento continuará por confirmar.</p>]]></pt>
         </locale>
 
 <!-- CancelVerification -->

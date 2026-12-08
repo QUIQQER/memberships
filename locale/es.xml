@@ -101,7 +101,7 @@
 <es><![CDATA[Recordatorio de confirmación de baja tras X días]]></es>
         </locale>
         <locale name="settings.cancelReminderDays.description" html="true">
-<es><![CDATA[Número de <b>días</b> tras los cuales los miembros reciben un correo recordándoles las confirmaciones de baja pendientes. Si no se confirma la baja antes de que caduque el enlace, la membresía continúa automáticamente.<br/><br/>El valor <b>0</b> significa que <b>no</b> se envía ningún recordatorio.]]></es>
+<es><![CDATA[Número de <b>días</b> tras los cuales los miembros reciben un correo recordándoles las confirmaciones de baja pendientes. Cuando caduca el enlace de confirmación, la baja sigue sin confirmar.<br/><br/>El valor <b>0</b> significa que <b>no</b> se envía ningún recordatorio.]]></es>
         </locale>
 
         <locale name="settings.dateformat.title">
@@ -816,7 +816,7 @@
 
 <!-- Templates -->
         <locale name="templates.mail.startcancel.subject">
-<es><![CDATA[Baja de tu membresía]]></es>
+<es><![CDATA[Confirma la baja de tu membresía]]></es>
         </locale>
         <locale name="templates.mail.startcancel.body" html="true">
 <es><![CDATA[<h1>Hola, [name]:</h1><p>Se ha solicitado la baja de tu membresía <b>[membershipTitle]</b> con fecha de fin <b>[endDate]</b>. Para confirmar la baja, abre el siguiente enlace:<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>La solicitud de baja solo se considerará recibida y válida una vez que la hayas confirmado mediante el enlace anterior.</p>]]></es>
@@ -833,8 +833,11 @@
         <locale name="templates.mail.expired.body" html="true">
 <es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> finalizó automáticamente el <b>[endDate]</b>.</p>]]></es>
         </locale>
+        <locale name="templates.mail.cancelled.subject">
+<es><![CDATA[Tu membresía ha finalizado]]></es>
+        </locale>
         <locale name="templates.mail.cancelled.body" html="true">
-<es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> finalizó el <b>[endDate]</b> debido a la baja solicitada el [cancelDate].</p>]]></es>
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> finalizó el <b>[endDate]</b>.</p>]]></es>
         </locale>
         <locale name="templates.mail.autoextend.subject" html="true">
 <es><![CDATA[Renovación automática de tu membresía]]></es>
@@ -858,7 +861,7 @@
 <es><![CDATA[Baja de tu membresía: confirmación pendiente]]></es>
         </locale>
         <locale name="templates.mail.confirmcancel_reminder.body">
-<es><![CDATA[<h1>Hola, [name]:</h1><p>El <b>[cancelDate]</b> se solicitó la baja de tu membresía <b>[membershipTitle]</b>. Aún no hemos recibido la confirmación.</p><p>Para confirmar la baja, abre el siguiente enlace:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Si no deseas dar de baja tu membresía, puedes ignorar este correo. La membresía continuará automáticamente como hasta ahora.</p>]]></es>
+<es><![CDATA[<h1>Hola, [name]:</h1><p>El <b>[cancelDate]</b> se solicitó la baja de tu membresía <b>[membershipTitle]</b>. Aún no hemos recibido la confirmación.</p><p>Para confirmar la baja, abre el siguiente enlace:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Si quieres conservar tu membresía, puedes ignorar este correo. La baja seguirá sin confirmar.</p>]]></es>
         </locale>
 
 <!-- CancelVerification -->

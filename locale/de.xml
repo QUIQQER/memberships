@@ -101,7 +101,7 @@
 <de><![CDATA[Kündigungserinnerung nach X Tagen]]></de>
         </locale>
         <locale name="settings.cancelReminderDays.description" html="true">
-<de><![CDATA[Anzahl an <b>Tagen</b>, nach denen Mitgliedschafts-Benutzer eine Erinnerung an ausstehende Kündigungs-Bestätigungen per E-Mail erhalten. Nicht gekündigte Mitgliedschaften laufen nach Ablauf der Gültigkeit des Bestätigungs-Links automatisch weiter.<br/><br/>Ein Wert von <b>0</b> bedeutet, dass <b>keine</b> Erinnerung verschickt wird.]]></de>
+<de><![CDATA[Anzahl an <b>Tagen</b>, nach denen Mitgliedschafts-Benutzer eine Erinnerung an ausstehende Kündigungs-Bestätigungen per E-Mail erhalten. Nach Ablauf des Bestätigungslinks bleibt die Kündigung unbestätigt.<br/><br/>Ein Wert von <b>0</b> bedeutet, dass <b>keine</b> Erinnerung verschickt wird.]]></de>
         </locale>
 
         <locale name="settings.dateformat.title">
@@ -816,7 +816,7 @@
 
 <!-- Templates -->
         <locale name="templates.mail.startcancel.subject">
-<de><![CDATA[Kündigung Ihrer Mitgliedschaft]]></de>
+<de><![CDATA[Bitte bestätigen Sie Ihre Kündigung]]></de>
         </locale>
         <locale name="templates.mail.startcancel.body" html="true">
 <de><![CDATA[<h1>Hallo [name]!</h1>
@@ -836,9 +836,12 @@
 <de><![CDATA[<h1>Hallo [name]!</h1>
             <p>Ihre Mitgliedschaft <b>[membershipTitle]</b> ist am <b>[endDate]</b> automatisch abgelaufen.</p>]]></de>
         </locale>
+        <locale name="templates.mail.cancelled.subject">
+<de><![CDATA[Ihre Mitgliedschaft ist beendet]]></de>
+        </locale>
         <locale name="templates.mail.cancelled.body" html="true">
 <de><![CDATA[<h1>Hallo [name]!</h1>
-            <p>Ihre Mitgliedschaft <b>[membershipTitle]</b> ist am <b>[endDate]</b> auf Grund Ihrer Kündigung vom [cancelDate] abgelaufen.</p>]]></de>
+            <p>Ihre Mitgliedschaft <b>[membershipTitle]</b> endete am <b>[endDate]</b>.</p>]]></de>
         </locale>
         <locale name="templates.mail.autoextend.subject" html="true">
 <de><![CDATA[Automatische Verlängerung Ihrer Mitgliedschaft]]></de>
@@ -868,7 +871,7 @@
 <de><![CDATA[<h1>Hallo [name]!</h1>
             <p>Am <b>[cancelDate]</b> wurde die Kündigung Ihrer Mitgliedschaft <b>[membershipTitle]</b> beantragt. Wir haben bisher keine Bestätigung dieser Kündigung erhalten.</p>
             <p>Um die Kündigung Ihrer Mitgliedschaft zu bestätigen, besuchen Sie bitte folgenden Link:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p>
-<p>Sollten Sie keine Kündigung wünschen, können Sie diese E-Mail ignorieren. Ihre Mitgliedschaft läuft dann automatisch wie gewohnt weiter.</p>]]></de>
+<p>Wenn Sie Ihre Mitgliedschaft behalten möchten, können Sie diese E-Mail ignorieren. Die Kündigung bleibt unbestätigt.</p>]]></de>
         </locale>
 
 <!-- CancelVerification -->

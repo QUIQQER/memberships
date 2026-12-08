@@ -101,7 +101,7 @@
 <en><![CDATA[Cancel confirmation reminder after X days]]></en>
         </locale>
         <locale name="settings.cancelReminderDays.description" html="true">
-<en><![CDATA[Number of <b>days</b> after which membership users receive an e-mail reminder about pending cancellation confirmations. Memberships that have not been cancelled continue automatically after the confirmation link expires.<br/><br/>A value of <b>0</b> means that <b>no</b> reminder is sent.]]></en>
+<en><![CDATA[Number of <b>days</b> after which membership users receive an e-mail reminder about pending cancellation confirmations. The cancellation remains unconfirmed after the confirmation link expires.<br/><br/>A value of <b>0</b> means that <b>no</b> reminder is sent.]]></en>
         </locale>
 
         <locale name="settings.dateformat.title">
@@ -816,7 +816,7 @@
 
 <!-- Templates -->
         <locale name="templates.mail.startcancel.subject">
-<en><![CDATA[Termination of your membership]]></en>
+<en><![CDATA[Please confirm your cancellation]]></en>
         </locale>
         <locale name="templates.mail.startcancel.body" html="true">
 <en><![CDATA[<h1>Hello [name]!</h1>
@@ -836,9 +836,12 @@
 <en><![CDATA[<h1>Hello [name]!</h1>
             <p>Your membership <b>[membershipTitle]</b> expired automatically on <b>[endDate]</b>.</p>]]></en>
         </locale>
+        <locale name="templates.mail.cancelled.subject">
+<en><![CDATA[Your membership has ended]]></en>
+        </locale>
         <locale name="templates.mail.cancelled.body" html="true">
 <en><![CDATA[<h1>Hello [name]!</h1>
-            <p>Your membership <b>[membershipTitle]</b> expired on <b>[endDate]</b> due to your cancellation from [cancelDate].</p>]]></en>
+            <p>Your membership <b>[membershipTitle]</b> ended on <b>[endDate]</b>.</p>]]></en>
         </locale>
         <locale name="templates.mail.autoextend.subject" html="true">
 <en><![CDATA[Automatic extension of your membership]]></en>
@@ -868,7 +871,7 @@
 <en><![CDATA[<h1>Hello [name]!</h1>
             <p>At <b>[cancelDate]</b> the cancellation of your membership <b>[membershipTitle]</b> was requested. We did not receive a confirmation of this cancellation yet.</p>
 <p>To confirm the cancellation please visit the following link:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p>
-<p>If you do not wish to cancel your membership you can just ignore this email. Your membership will then automatically continue as usual.</p>
+<p>If you want to keep your membership, you can ignore this email. Your cancellation will remain unconfirmed.</p>
 ]]></en>
         </locale>
 

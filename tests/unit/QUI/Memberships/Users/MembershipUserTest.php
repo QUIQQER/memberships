@@ -571,15 +571,19 @@ class MembershipUserTest extends TestCase
 
     public function testExpireAndCancelArchiveAndNotifyUser(): void
     {
-        $User = $this->createMock(UserInterface::class);
-        $User->method('getLocale')->willReturn(QUI::getLocale());
-
         foreach (
             [
-                'expire' => Handler::ARCHIVE_REASON_EXPIRED,
-                'cancel' => Handler::ARCHIVE_REASON_CANCELLED
-            ] as $method => $reason
+                'expire' => [Handler::ARCHIVE_REASON_EXPIRED, 'expired'],
+                'cancel' => [Handler::ARCHIVE_REASON_CANCELLED, 'cancelled']
+            ] as $method => [$reason, $mail]
         ) {
+            $Locale = $this->createMock(QUI\Locale::class);
+            $Locale->expects(self::once())
+                ->method('get')
+                ->with('quiqqer/memberships', 'templates.mail.' . $mail . '.subject')
+                ->willReturn('Membership status');
+            $User = $this->createMock(UserInterface::class);
+            $User->method('getLocale')->willReturn($Locale);
             $MembershipUser = $this->membershipUserMock([
                 'addHistoryEntry',
                 'archive',
@@ -590,7 +594,9 @@ class MembershipUserTest extends TestCase
             $MembershipUser->expects(self::once())
                 ->method('archive')
                 ->with($reason);
-            $MembershipUser->expects(self::once())->method('sendMail');
+            $MembershipUser->expects(self::once())
+                ->method('sendMail')
+                ->with('Membership status', self::stringEndsWith('mail_' . $mail . '.html'));
 
             $MembershipUser->{$method}();
         }
@@ -663,9 +669,15 @@ class MembershipUserTest extends TestCase
 
     public function testStartManualCancelCreatesVerificationAndPersistsPendingState(): void
     {
+        $Locale = $this->createMock(QUI\Locale::class);
+        $Locale->expects(self::once())
+            ->method('get')
+            ->with('quiqqer/memberships', 'templates.mail.startcancel.subject')
+            ->willReturn('Bevestig uw opzegging');
+        $Locale->method('formatDate')->willReturn('31-03-2024');
         $User = $this->sessionUserDouble();
         $User->method('getAttribute')->with('email')->willReturn('user@example.invalid');
-        $User->method('getLocale')->willReturn(QUI::getLocale());
+        $User->method('getLocale')->willReturn($Locale);
         $Membership = $this->createMock(Membership::class);
         $Membership->method('isInfinite')->willReturn(false);
         $Membership->method('isDefault')->willReturn(false);
@@ -706,7 +718,7 @@ class MembershipUserTest extends TestCase
         $MembershipUser->expects(self::once())
             ->method('sendMail')
             ->with(
-                self::isType('string'),
+                'Bevestig uw opzegging',
                 self::stringEndsWith('mail_startcancel.html'),
                 self::callback(static fn(array $data): bool =>
                     $data['cancelUrl'] === 'https://example.invalid/cancel'
@@ -912,6 +924,65 @@ class MembershipUserTest extends TestCase
         $MembershipUser->expects(self::never())->method('sendMail');
 
         $MembershipUser->sendConfirmCancelMail();
+    }
+
+    public function testCancellationConfirmationMailUsesStoredEndDate(): void
+    {
+        $User = $this->createMock(UserInterface::class);
+        $User->method('getLocale')->willReturn(QUI::getLocale());
+        $MembershipUser = $this->membershipUserMock([
+            'getUserOrThrow',
+            'getAttribute',
+            'formatDate',
+            'sendMail'
+        ]);
+        $MembershipUser->method('getUserOrThrow')->willReturn($User);
+        $MembershipUser->method('getAttribute')->with('cancelEndDate')->willReturn('2024-03-01 12:00:00');
+        $MembershipUser->expects(self::once())
+            ->method('formatDate')
+            ->with('2024-03-01 12:00:00')
+            ->willReturn('01.03.2024');
+        $MembershipUser->expects(self::once())
+            ->method('sendMail')
+            ->with(
+                self::isType('string'),
+                self::stringEndsWith('mail_confirmcancel.html'),
+                ['cancelEndDate' => '01.03.2024']
+            );
+
+        $MembershipUser->sendConfirmCancelMail();
+    }
+
+    public function testSystemCancellationMailUsesMembershipEndDate(): void
+    {
+        $User = $this->createMock(UserInterface::class);
+        $User->method('getLocale')->willReturn(QUI::getLocale());
+        $MembershipUser = $this->membershipUserMock([
+            'archive',
+            'getUserOrThrow',
+            'getAttribute',
+            'formatDate',
+            'sendMail'
+        ]);
+        $MembershipUser->method('getUserOrThrow')->willReturn($User);
+        $MembershipUser->method('getAttribute')->willReturnMap([
+            ['cancelStatus', Handler::CANCEL_STATUS_CANCELLED_BY_SYSTEM],
+            ['endDate', '2024-03-01 12:00:00'],
+            ['cancelEndDate', '2024-04-01 12:00:00']
+        ]);
+        $MembershipUser->expects(self::once())
+            ->method('formatDate')
+            ->with('2024-03-01 12:00:00')
+            ->willReturn('01.03.2024');
+        $MembershipUser->expects(self::once())
+            ->method('sendMail')
+            ->with(
+                self::isType('string'),
+                self::stringEndsWith('mail_cancelled.html'),
+                ['cancelEndDate' => '01.03.2024']
+            );
+
+        $MembershipUser->cancel();
     }
 
     public function testCancelReminderReturnsFalseWithoutVerification(): void
