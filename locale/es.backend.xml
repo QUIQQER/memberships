@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.membershipssearchpopup.title">
+<es><![CDATA[Gestión de membresías]]></es>
+            </locale>
+            <locale name="controls.membershipsmanagerpanel.title">
+<es><![CDATA[Membresías]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.addmembership">
+<es><![CDATA[Nueva membresía]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.editmembership">
+<es><![CDATA[Editar]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.removemembership">
+<es><![CDATA[Eliminar]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.title">
+<es><![CDATA[Título]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.description">
+<es><![CDATA[Descripción]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.duration">
+<es><![CDATA[Duración]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.userCount">
+<es><![CDATA[Usuarios]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.autoExtend">
+<es><![CDATA[Renovar automáticamente]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.title">
+<es><![CDATA[Nueva membresía]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.title.info">
+<es><![CDATA[Introduce un título para la membresía]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.groups.info">
+<es><![CDATA[Selecciona al menos un grupo vinculado a esta membresía]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.confirm.btn.text">
+<es><![CDATA[Crear membresía]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.confirm.btn">
+<es><![CDATA[Haz clic aquí para crear una membresía con el título indicado]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.deletememberships.popup.title">
+<es><![CDATA[Eliminar membresías]]></es>
+            </locale>
+            <locale name="controls.membershipsmanager.deletememberships.popup.info">
+<es><![CDATA[¿Quieres eliminar definitivamente las siguientes membresías? Solo es posible si ya no tienen miembros:<br><br>[memberships]]]></es>
+            </locale>
+            <locale name="controls.membership.title">
+<es><![CDATA[M - [title]]]></es>
+            </locale>
+            <locale name="controls.membership.category.settings">
+<es><![CDATA[Configuración básica]]></es>
+            </locale>
+            <locale name="controls.membership.category.users">
+<es><![CDATA[Usuarios]]></es>
+            </locale>
+            <locale name="controls.membership.category.usersArchive">
+<es><![CDATA[Archivo de usuarios]]></es>
+            </locale>
+            <locale name="controls.membership.category.products">
+<es><![CDATA[Productos]]></es>
+            </locale>
+            <locale name="controls.membership.category.contracts">
+<es><![CDATA[Contratos]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.headerSettings">
+<es><![CDATA[Información de la membresía]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.labelTitle">
+<es><![CDATA[Título]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.labelDescription">
+<es><![CDATA[Descripción breve]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.labelContent">
+<es><![CDATA[Descripción detallada]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.headerDuration">
+<es><![CDATA[Configuración de la duración]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.labelDuration">
+<es><![CDATA[Duración]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.labelAutoExtend">
+<es><![CDATA[Renovación automática]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.headerGroups">
+<es><![CDATA[Grupos]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.labelGroups">
+<es><![CDATA[Grupos asignados]]></es>
+            </locale>
+            <locale name="controls.membership.template.settings.autoExtend">
+<es><![CDATA[Al finalizar su duración, esta membresía se renueva automáticamente por otro periodo de la duración configurada]]></es>
+            </locale>
+            <locale name="controls.membership.lock.title">
+<es><![CDATA[¡Membresía bloqueada!]]></es>
+            </locale>
+            <locale name="controls.membership.lock.unlock.info" html="true">
+<es><![CDATA[Otro usuario está editando esta membresía. Para evitar datos incoherentes, solo debería editarla una persona a la vez. Si quieres editarla de todos modos, haz clic en el botón de abajo.<br/><br/><b>Atención:</b> tus cambios podrían sobrescribir los de otro usuario o ser sobrescritos por ellos.]]></es>
+            </locale>
+            <locale name="controls.membership.lock.info" html="true">
+<es><![CDATA[Otro usuario está editando esta membresía. Para evitar datos incoherentes, solo puede editarla una persona a la vez. Inténtalo de nuevo más tarde.]]></es>
+            </locale>
+            <locale name="controls.membership.lock.btn.ignore.text">
+<es><![CDATA[Editar la membresía de todos modos]]></es>
+            </locale>
+            <locale name="controls.membership.lock.btn.close.text">
+<es><![CDATA[Cerrar el panel de membresía]]></es>
+            </locale>
+            <locale name="controls.membership.search.input.placeholder">
+<es><![CDATA[Buscar miembros]]></es>
+            </locale>
+            <locale name="controls.products.membershipselect.empty.placeholder">
+<es><![CDATA[Todavía no hay ninguna membresía asignada]]></es>
+            </locale>
+            <locale name="controls.settings.productsettings.package.required" html="true">
+<es><![CDATA[Esta opción requiere el módulo de QUIQQER <b>quiqqer/products</b>]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.btn.createproduct">
+<es><![CDATA[Crear producto]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.btn.viewproduct">
+<es><![CDATA[Detalles del producto]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.id">
+<es><![CDATA[ID del producto]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.articleNo">
+<es><![CDATA[N.º de artículo]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.title">
+<es><![CDATA[Título del producto]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.information" html="true">
+<es><![CDATA[¿Quieres crear un producto para la membresía <b>[title]</b>? Se utilizarán automáticamente el título y la descripción breve de la membresía.]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.title">
+<es><![CDATA[Crear nuevo producto]]></es>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.text" html="true">
+<es><![CDATA[Nuevo producto para la membresía «[title]»]]></es>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

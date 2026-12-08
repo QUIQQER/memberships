@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php,js">
+            <locale name="permission.quiqqer.memberships._header">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.mcp">
+<nl><![CDATA[Mag lidmaatschappen gebruiken via MCP]]></nl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.create">
+<nl><![CDATA[Mag lidmaatschappen aanmaken]]></nl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit">
+<nl><![CDATA[Mag lidmaatschappen bewerken (alleen de lidmaatschapsgegevens)]]></nl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit_users">
+<nl><![CDATA[Mag leden beheren (toevoegen, bewerken en verwijderen)]]></nl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.delete">
+<nl><![CDATA[Mag lidmaatschappen verwijderen]]></nl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.force_edit">
+<nl><![CDATA[Mag lidmaatschapsvensters ontgrendelen die een andere gebruiker bewerkt en ze zelf bewerken]]></nl>
+            </locale>
+            <locale name="settings.menu.title">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="settings.category.title">
+<nl><![CDATA[Instellingen]]></nl>
+            </locale>
+            <locale name="settings.membershipusers.title">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="settings.extendMode.title">
+<nl><![CDATA[Verlenging van lidmaatschappen voor actieve leden]]></nl>
+            </locale>
+            <locale name="settings.extendMode.description">
+<nl><![CDATA[Bepaalt hoe de looptijd wordt verlengd wanneer een gebruiker opnieuw wordt toegevoegd aan een lidmaatschap dat al actief is.]]></nl>
+            </locale>
+            <locale name="settings.extendMode.option.reset">
+<nl><![CDATA[De begin- en einddatum worden opnieuw ingesteld alsof de gebruiker net lid is geworden]]></nl>
+            </locale>
+            <locale name="settings.extendMode.option.prolong">
+<nl><![CDATA[De einddatum wordt opgeschoven met de duur van het lidmaatschap]]></nl>
+            </locale>
+            <locale name="settings.durationMode.title">
+<nl><![CDATA[Nauwkeurigheid van de looptijd]]></nl>
+            </locale>
+            <locale name="settings.durationMode.description">
+<nl><![CDATA[Bepaalt hoe nauwkeurig de looptijd van lidmaatschappen wordt berekend. Met de instelling <b>Exact</b> kunt u ook <b>minuten</b> en <b>uren</b> als eenheid kiezen.]]></nl>
+            </locale>
+            <locale name="settings.durationMode.option.day">
+<nl><![CDATA[Op dagniveau (de looptijd wordt naar boven afgerond op hele dagen)]]></nl>
+            </locale>
+            <locale name="settings.durationMode.option.exact">
+<nl><![CDATA[Exact (de looptijd wordt op de seconde nauwkeurig berekend)]]></nl>
+            </locale>
+            <locale name="settings.cancelDuration.title">
+<nl><![CDATA[Geldigheidsduur van links voor het bevestigen van opzeggingen]]></nl>
+            </locale>
+            <locale name="settings.cancelDuration.description" html="true">
+<nl><![CDATA[Bepaalt hoe lang de link waarmee een gebruiker de opzegging bevestigt geldig blijft (in <b>minuten</b>).]]></nl>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.title">
+<nl><![CDATA[E-mail bij automatische verlenging]]></nl>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.description">
+<nl><![CDATA[De gebruiker krijgt een e-mail wanneer het lidmaatschap automatisch wordt verlengd.]]></nl>
+            </locale>
+            <locale name="settings.sendManualExtendMail.title">
+<nl><![CDATA[E-mail bij handmatige verlenging]]></nl>
+            </locale>
+            <locale name="settings.sendManualExtendMail.description">
+<nl><![CDATA[De gebruiker krijgt een e-mail wanneer het lidmaatschap handmatig wordt verlengd. Dat gebeurt wanneer een beheerder de einddatum wijzigt of een gebruiker opnieuw toevoegt aan een lidmaatschap dat al actief is.]]></nl>
+            </locale>
+            <locale name="settings.linkWithContracts.title">
+<nl><![CDATA[Koppelen aan contracten]]></nl>
+            </locale>
+            <locale name="settings.linkWithContracts.description" html="true">
+<nl><![CDATA[Lidmaatschappen en contracten die uit dezelfde bestelling voortkomen, worden aan elkaar gekoppeld. Bij opzegging van het lidmaatschap kan ook het contract worden opgezegd, afhankelijk van de instellingen van de contractmodule. Bij beëindiging van een contract eindigt ook het gekoppelde lidmaatschap. Hiervoor is <b>quiqqer/contracts</b> vereist.]]></nl>
+            </locale>
+            <locale name="settings.cancelReminderDays.title">
+<nl><![CDATA[Herinnering voor onbevestigde opzeggingen na een aantal dagen]]></nl>
+            </locale>
+            <locale name="settings.cancelReminderDays.description" html="true">
+<nl><![CDATA[Aantal <b>dagen</b> waarna leden een e-mail krijgen als hun opzegging nog niet is bevestigd. Na het verlopen van de link blijft de opzegging onbevestigd.<br/><br/>Bij <b>0</b> wordt <b>geen</b> herinnering verstuurd.]]></nl>
+            </locale>
+            <locale name="settings.dateformat.title">
+<nl><![CDATA[Datumnotatie]]></nl>
+            </locale>
+            <locale name="settings.dateFormatShort.title">
+<nl><![CDATA[Datumnotatie (kort)]]></nl>
+            </locale>
+            <locale name="settings.dateFormatShort.description" html="true">
+<nl><![CDATA[Korte datumnotatie. Deze wordt in berichten aan de gebruiker gebruikt als de <b>nauwkeurigheid van de looptijd</b> is ingesteld op <b>Op dagniveau</b>.<br><br>Zie voor de beschikbare notatiecodes: <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></nl>
+            </locale>
+            <locale name="settings.dateFormatLong.title">
+<nl><![CDATA[Datumnotatie (lang)]]></nl>
+            </locale>
+            <locale name="settings.dateFormatLong.description" html="true">
+<nl><![CDATA[Lange datumnotatie. Deze wordt in berichten aan de gebruiker gebruikt als de <b>nauwkeurigheid van de looptijd</b> is ingesteld op <b>Exact</b>.<br><br>Zie voor de beschikbare notatiecodes: <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></nl>
+            </locale>
+            <locale name="settings.products.title">
+<nl><![CDATA[Producten]]></nl>
+            </locale>
+            <locale name="settings.categoryId.title">
+<nl><![CDATA[Productcategorie voor lidmaatschapsproducten]]></nl>
+            </locale>
+            <locale name="settings.categoryId.description" html="true">
+<nl><![CDATA[Standaardcategorie voor alle producten die vanuit een lidmaatschap worden aangemaakt.]]></nl>
+            </locale>
+            <locale name="settings.viewDataMode.title">
+<nl><![CDATA[Gegevensbron voor de website]]></nl>
+            </locale>
+            <locale name="settings.viewDataMode.description" html="true">
+<nl><![CDATA[Bepaalt welke gegevensbron wordt gebruikt voor de <b>titel</b>, <b>korte beschrijving</b> en <b>uitgebreide beschrijving</b> van het lidmaatschap op de website.]]></nl>
+            </locale>
+            <locale name="settings.viewDataMode.option.membership">
+<nl><![CDATA[Lidmaatschap]]></nl>
+            </locale>
+            <locale name="settings.viewDataMode.option.product">
+<nl><![CDATA[Product (indien gekoppeld, vereist quiqqer/products)]]></nl>
+            </locale>
+            <locale name="settings.defaultMembershipId.title">
+<nl><![CDATA[Standaardlidmaatschap]]></nl>
+            </locale>
+            <locale name="settings.defaultMembershipId.description">
+<nl><![CDATA[Alle gebruikers van het systeem worden automatisch aan dit lidmaatschap toegevoegd. Gebruikers kunnen dit lidmaatschap niet opzeggen.]]></nl>
+            </locale>
+            <locale name="settings.membershipFieldId.title">
+<nl><![CDATA[Productveld voor lidmaatschappen]]></nl>
+            </locale>
+            <locale name="settings.membershipFieldId.description">
+<nl><![CDATA[Bepaalt welk productveld wordt gebruikt om een lidmaatschap aan een product te koppelen.]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

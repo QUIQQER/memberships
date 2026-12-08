@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<pt><![CDATA[Foi enviado um e-mail a lembrar que a confirmação do cancelamento está pendente.]]></pt>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<pt><![CDATA[Não é possível eliminar este campo de produto porque é necessário para o pacote instalado "quiqqer/memberships".]]></pt>
+            </locale>
+            <locale name="exception.handler.no.title">
+<pt><![CDATA[A adesão tem de ter um título.]]></pt>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<pt><![CDATA[A adesão tem de ter pelo menos um grupo atribuído.]]></pt>
+            </locale>
+            <locale name="message.ajax.general.error">
+<pt><![CDATA[Ocorreu um erro inesperado ao processar o seu pedido. Contacte um administrador.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<pt><![CDATA[Não foi possível criar a adesão:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<pt><![CDATA[A adesão <b>[title]</b> foi criada com sucesso.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<pt><![CDATA[Não foi possível eliminar todas as adesões:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<pt><![CDATA[As adesões foram eliminadas com sucesso.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<pt><![CDATA[Não foi possível atualizar a adesão:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<pt><![CDATA[A adesão <b>[title]</b> (#[id]) foi atualizada com sucesso.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<pt><![CDATA[Os utilizadores foram adicionados à adesão <b>[membershipTitle]</b> (#[membershipId]).]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<pt><![CDATA[Não foi possível adicionar o utilizador à adesão:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<pt><![CDATA[Não foi possível remover os utilizadores da adesão:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<pt><![CDATA[Os utilizadores foram removidos da adesão.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<pt><![CDATA[Não foi possível atualizar o membro:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<pt><![CDATA[O membro <b>[membershipUserName]</b> (#[membershipUserId]) foi atualizado com sucesso.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<pt><![CDATA[Não foi possível enviar o e-mail de cancelamento:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<pt><![CDATA[O e-mail de cancelamento foi enviado ao membro <b>[membershipUserName]</b> (#[membershipUserId]).]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<pt><![CDATA[Inicie sessão para cancelar a sua adesão.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<pt><![CDATA[Não foi possível cancelar a adesão:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<pt><![CDATA[O cancelamento da sua adesão foi solicitado. <b>Receberá um e-mail com instruções para confirmar o cancelamento.</b>]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<pt><![CDATA[Inicie sessão para retirar o pedido de cancelamento da sua adesão.]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<pt><![CDATA[Não foi possível retirar o pedido de cancelamento da adesão:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<pt><![CDATA[Foi solicitada a retirada do cancelamento da sua adesão. <b>Receberá um e-mail com instruções para confirmar a retirada.</b>]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<pt><![CDATA[Não foi possível criar o produto:<br><br>[error]]]></pt>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<pt><![CDATA[O produto foi criado com sucesso.]]></pt>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<pt><![CDATA[Não é possível editar uma adesão enquanto estiver bloqueada por outro utilizador.]]></pt>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<pt><![CDATA[A duração de uma adesão tem de ser de pelo menos 1.]]></pt>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<pt><![CDATA[O utilizador com o ID #[userId] não pertence a esta adesão.]]></pt>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<pt><![CDATA[Só é possível eliminar uma adesão se já não tiver membros. Remova todos os membros antes de eliminar a adesão.]]></pt>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<pt><![CDATA[Cada membro tem de estar associado a um utilizador do QUIQQER.]]></pt>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<pt><![CDATA[Cada membro tem de estar associado a uma adesão.]]></pt>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<pt><![CDATA[O utilizador <b>[userName]</b> (#[userId]) já pertence a esta adesão.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<pt><![CDATA[Esta adesão já está cancelada.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<pt><![CDATA[O processo de cancelamento desta adesão ainda não foi iniciado.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<pt><![CDATA[O hash de verificação do cancelamento desta adesão é inválido.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<pt><![CDATA[#[id] - As datas de início ou fim estão num formato incorreto.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<pt><![CDATA[#[id] - O início não pode ser posterior ao fim.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<pt><![CDATA[Não é possível enviar e-mails ao membro porque não tem um endereço de e-mail registado.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<pt><![CDATA[Só o próprio membro pode cancelar a sua adesão.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<pt><![CDATA[Não é possível retirar o cancelamento desta adesão.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<pt><![CDATA[Não pode cancelar esta adesão porque a sua conta não tem um endereço de e-mail válido. Contacte um administrador.]]></pt>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<pt><![CDATA[Não pode retirar o cancelamento da sua adesão porque a sua conta não tem um endereço de e-mail válido. Contacte um administrador.]]></pt>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<pt><![CDATA[Aderiu em [addedDate]. Se não cancelar até [cancelUntilDate], a sua adesão será renovada automaticamente em [cycleEndDate] até [nextCycleEndDate].]]></pt>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<pt><![CDATA[Aderiu em [addedDate]. Se não cancelar a adesão, esta será renovada automaticamente em [cycleEndDate] até [nextCycleEndDate].]]></pt>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<pt><![CDATA[Aderiu em [addedDate] e pode cancelar a sua adesão a qualquer momento.]]></pt>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<pt><![CDATA[O prazo para cancelar a adesão no período atual (de [cycleBeginDate] a [cycleEndDate]) terminou em [cancelUntilDate]. Por isso, a adesão será renovada automaticamente em [cycleEndDate] até [nextCycleEndDate].]]></pt>
+            </locale>
+            <locale name="verification.cancel.success">
+<pt><![CDATA[O cancelamento da sua adesão foi confirmado. Receberá a confirmação num e-mail separado.]]></pt>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<pt><![CDATA[Ocorreu um erro ao cancelar a sua adesão. Inicie novamente o processo de cancelamento ou contacte um administrador.]]></pt>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<pt><![CDATA[A ligação para confirmar o cancelamento expirou. Inicie novamente o processo de cancelamento.]]></pt>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<pt><![CDATA[A adesão já está cancelada.]]></pt>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<pt><![CDATA[O cancelamento da sua adesão «[membershipTitle]» foi retirado. A adesão continuará a renovar-se automaticamente em [endDate].]]></pt>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<pt><![CDATA[O cancelamento da sua adesão «[membershipTitle]» foi retirado. A adesão terminará automaticamente em [endDate].]]></pt>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<pt><![CDATA[Ocorreu um erro ao retirar o cancelamento da sua adesão. Inicie novamente o processo ou contacte um administrador.]]></pt>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<pt><![CDATA[A ligação para confirmar a retirada do cancelamento expirou. Inicie novamente o processo.]]></pt>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<pt><![CDATA[O cancelamento da adesão já foi retirado.]]></pt>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<pt><![CDATA[O cancelamento da adesão foi retirado automaticamente porque o utilizador não o confirmou.]]></pt>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

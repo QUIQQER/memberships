@@ -1,10 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<locales>
-    <file file="/locale/de.xml"/>
-    <file file="/locale/en.xml"/>
-    <file file="/locale/es.xml"/>
-    <file file="/locale/pt.xml"/>
-    <file file="/locale/fr.xml"/>
-    <file file="/locale/it.xml"/>
-    <file file="/locale/pl.xml"/>
-</locales>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <!-- German -->
+        <file file="/locale/de.xml"/>
+        <file file="/locale/de.settings.xml"/>
+        <file file="/locale/de.profile.xml"/>
+        <file file="/locale/de.backend.xml"/>
+        <file file="/locale/de.members.xml"/>
+        <file file="/locale/de.messages.xml"/>
+        <file file="/locale/de.mail.xml"/>
+
+        <!-- English -->
+        <file file="/locale/en.xml"/>
+        <file file="/locale/en.settings.xml"/>
+        <file file="/locale/en.profile.xml"/>
+        <file file="/locale/en.backend.xml"/>
+        <file file="/locale/en.members.xml"/>
+        <file file="/locale/en.messages.xml"/>
+        <file file="/locale/en.mail.xml"/>
+
+        <!-- Spanish -->
+        <file file="/locale/es.xml"/>
+        <file file="/locale/es.settings.xml"/>
+        <file file="/locale/es.profile.xml"/>
+        <file file="/locale/es.backend.xml"/>
+        <file file="/locale/es.members.xml"/>
+        <file file="/locale/es.messages.xml"/>
+        <file file="/locale/es.mail.xml"/>
+
+        <!-- Portuguese -->
+        <file file="/locale/pt.xml"/>
+        <file file="/locale/pt.settings.xml"/>
+        <file file="/locale/pt.profile.xml"/>
+        <file file="/locale/pt.backend.xml"/>
+        <file file="/locale/pt.members.xml"/>
+        <file file="/locale/pt.messages.xml"/>
+        <file file="/locale/pt.mail.xml"/>
+
+        <!-- French -->
+        <file file="/locale/fr.xml"/>
+        <file file="/locale/fr.settings.xml"/>
+        <file file="/locale/fr.profile.xml"/>
+        <file file="/locale/fr.backend.xml"/>
+        <file file="/locale/fr.members.xml"/>
+        <file file="/locale/fr.messages.xml"/>
+        <file file="/locale/fr.mail.xml"/>
+
+        <!-- Italian -->
+        <file file="/locale/it.xml"/>
+        <file file="/locale/it.settings.xml"/>
+        <file file="/locale/it.profile.xml"/>
+        <file file="/locale/it.backend.xml"/>
+        <file file="/locale/it.members.xml"/>
+        <file file="/locale/it.messages.xml"/>
+        <file file="/locale/it.mail.xml"/>
+
+        <!-- Polish -->
+        <file file="/locale/pl.xml"/>
+        <file file="/locale/pl.settings.xml"/>
+        <file file="/locale/pl.profile.xml"/>
+        <file file="/locale/pl.backend.xml"/>
+        <file file="/locale/pl.members.xml"/>
+        <file file="/locale/pl.messages.xml"/>
+        <file file="/locale/pl.mail.xml"/>
+
+        <!-- Dutch -->
+        <file file="/locale/nl.xml"/>
+        <file file="/locale/nl.settings.xml"/>
+        <file file="/locale/nl.profile.xml"/>
+        <file file="/locale/nl.backend.xml"/>
+        <file file="/locale/nl.members.xml"/>
+        <file file="/locale/nl.messages.xml"/>
+        <file file="/locale/nl.mail.xml"/>
+    </locales>
+</quiqqer>

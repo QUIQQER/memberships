@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<fr><![CDATA[Un e-mail de rappel de confirmation de résiliation en attente a été envoyé.]]></fr>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<fr><![CDATA[Ce champ produit ne peut pas être supprimé, car il est nécessaire au paquet installé « quiqqer/memberships ».]]></fr>
+            </locale>
+            <locale name="exception.handler.no.title">
+<fr><![CDATA[Une adhésion doit avoir un titre.]]></fr>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<fr><![CDATA[Une adhésion doit avoir au moins un groupe attribué.]]></fr>
+            </locale>
+            <locale name="message.ajax.general.error">
+<fr><![CDATA[Une erreur inattendue s’est produite lors du traitement de votre demande. Contactez un administrateur.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<fr><![CDATA[L’adhésion n’a pas pu être créée :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<fr><![CDATA[L’adhésion <b>[title]</b> a été créée.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<fr><![CDATA[Les adhésions n’ont pas toutes pu être supprimées :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<fr><![CDATA[Les adhésions ont été supprimées.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<fr><![CDATA[L’adhésion n’a pas pu être mise à jour :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<fr><![CDATA[L’adhésion <b>[title]</b> (#[id]) a été mise à jour.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<fr><![CDATA[Les utilisateurs ont été ajoutés à l’adhésion <b>[membershipTitle]</b> (#[membershipId]).]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<fr><![CDATA[L’utilisateur n’a pas pu être ajouté à l’adhésion :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<fr><![CDATA[Les utilisateurs n’ont pas pu être retirés de l’adhésion :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<fr><![CDATA[Les utilisateurs ont été retirés de l’adhésion.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<fr><![CDATA[Le membre n’a pas pu être mis à jour :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<fr><![CDATA[Le membre <b>[membershipUserName]</b> (#[membershipUserId]) a été mis à jour.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<fr><![CDATA[L’e-mail de résiliation n’a pas pu être envoyé :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<fr><![CDATA[L’e-mail de résiliation a été envoyé au membre <b>[membershipUserName]</b> (#[membershipUserId]).]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<fr><![CDATA[Connectez-vous pour résilier votre adhésion.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<fr><![CDATA[L’adhésion n’a pas pu être résiliée :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<fr><![CDATA[La résiliation de votre adhésion a été demandée. <b>Vous recevrez un e-mail avec les instructions pour la confirmer.</b>]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<fr><![CDATA[Connectez-vous pour retirer la résiliation de votre adhésion.]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<fr><![CDATA[La résiliation de l’adhésion n’a pas pu être retirée :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<fr><![CDATA[Le retrait de la résiliation de votre adhésion a été demandé. <b>Vous recevrez un e-mail avec les instructions pour le confirmer.</b>]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<fr><![CDATA[Le produit n’a pas pu être créé :<br><br>[error]]]></fr>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<fr><![CDATA[Le produit a été créé.]]></fr>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<fr><![CDATA[Une adhésion ne peut pas être modifiée tant qu’elle est verrouillée par un autre utilisateur.]]></fr>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<fr><![CDATA[La durée d’une adhésion doit être d’au moins 1.]]></fr>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<fr><![CDATA[L’utilisateur ayant l’ID #[userId] ne fait pas partie de cette adhésion.]]></fr>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<fr><![CDATA[Une adhésion ne peut être supprimée que si elle ne compte plus de membres. Retirez tous les membres avant de la supprimer.]]></fr>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<fr><![CDATA[Chaque membre doit être associé à un utilisateur QUIQQER.]]></fr>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<fr><![CDATA[Chaque membre doit être associé à une adhésion.]]></fr>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<fr><![CDATA[L’utilisateur <b>[userName]</b> (#[userId]) fait déjà partie de cette adhésion.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<fr><![CDATA[Cette adhésion est déjà résiliée.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<fr><![CDATA[La procédure de résiliation de cette adhésion n’a pas encore été lancée.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<fr><![CDATA[Le hash de vérification de la résiliation de cette adhésion est invalide.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<fr><![CDATA[#[id] - Les dates de début ou de fin sont au mauvais format.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<fr><![CDATA[#[id] - Le début ne peut pas être postérieur à la fin.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<fr><![CDATA[Aucun e-mail ne peut être envoyé au membre, car aucune adresse e-mail n’est enregistrée pour lui.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<fr><![CDATA[Seul le membre lui-même peut résilier son adhésion.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<fr><![CDATA[La résiliation de cette adhésion ne peut pas être retirée.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<fr><![CDATA[Vous ne pouvez pas résilier cette adhésion, car aucune adresse e-mail valide n’est associée à votre compte. Contactez un administrateur.]]></fr>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<fr><![CDATA[Vous ne pouvez pas retirer la résiliation de votre adhésion, car aucune adresse e-mail valide n’est associée à votre compte. Contactez un administrateur.]]></fr>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<fr><![CDATA[Vous avez adhéré le [addedDate]. Si vous ne résiliez pas au plus tard le [cancelUntilDate], votre adhésion sera renouvelée automatiquement le [cycleEndDate] jusqu’au [nextCycleEndDate].]]></fr>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<fr><![CDATA[Vous avez adhéré le [addedDate]. Si vous ne résiliez pas votre adhésion, elle sera renouvelée automatiquement le [cycleEndDate] jusqu’au [nextCycleEndDate].]]></fr>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<fr><![CDATA[Vous avez adhéré le [addedDate] et pouvez résilier votre adhésion à tout moment.]]></fr>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<fr><![CDATA[La date limite de résiliation pour la période en cours (du [cycleBeginDate] au [cycleEndDate]) était le [cancelUntilDate]. Votre adhésion sera donc renouvelée automatiquement le [cycleEndDate] jusqu’au [nextCycleEndDate].]]></fr>
+            </locale>
+            <locale name="verification.cancel.success">
+<fr><![CDATA[La résiliation de votre adhésion a été confirmée. Vous recevrez une confirmation dans un e-mail séparé.]]></fr>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<fr><![CDATA[Une erreur s’est produite lors de la résiliation de votre adhésion. Recommencez la procédure ou contactez un administrateur.]]></fr>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<fr><![CDATA[Le lien de confirmation de résiliation a expiré. Recommencez la procédure de résiliation.]]></fr>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<fr><![CDATA[L’adhésion est déjà résiliée.]]></fr>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<fr><![CDATA[La résiliation de votre adhésion « [membershipTitle] » a été retirée. L’adhésion sera renouvelée automatiquement le [endDate].]]></fr>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<fr><![CDATA[La résiliation de votre adhésion « [membershipTitle] » a été retirée. L’adhésion expirera automatiquement le [endDate].]]></fr>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<fr><![CDATA[Une erreur s’est produite lors du retrait de votre résiliation. Recommencez la procédure ou contactez un administrateur.]]></fr>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<fr><![CDATA[Le lien de confirmation du retrait de résiliation a expiré. Recommencez la procédure.]]></fr>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<fr><![CDATA[La résiliation de l’adhésion a déjà été retirée.]]></fr>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<fr><![CDATA[La résiliation de l’adhésion a été retirée automatiquement, car l’utilisateur ne l’a pas confirmée.]]></fr>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.profile.userprofile.template.header">
+<it><![CDATA[Le mie iscrizioni]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembership">
+<it><![CDATA[Iscrizione]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembershipData">
+<it><![CDATA[Dettagli]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelAddedDate">
+<it><![CDATA[Iscritto dal]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.autoExtend">
+<it><![CDATA[Rinnovo automatico il]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.noAutoExtend">
+<it><![CDATA[L’iscrizione termina]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.cancelled">
+<it><![CDATA[Termina il]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.endDate.infinite">
+<it><![CDATA[-]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelStatus">
+<it><![CDATA[Stato]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.cancelled">
+<it><![CDATA[disdetta]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.active">
+<it><![CDATA[attiva]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.cancel.text">
+<it><![CDATA[Disdici l’iscrizione]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.abortcancel.text">
+<it><![CDATA[Ritira la disdetta]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.title">
+<it><![CDATA[Informazioni sulla durata del contratto]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.text">
+<it><![CDATA[Durata del contratto e disdetta]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.btn_title">
+<it><![CDATA[Informazioni sulla durata del contratto]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.info" html="true">
+<it><![CDATA[Vuoi disdire la tua iscrizione <b>[title]</b>? Terminerà il <b>[endDate]</b>. Fino a quella data potrai continuare a usufruire di tutti i vantaggi e ritirare la disdetta in qualsiasi momento.]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.text">
+<it><![CDATA[Disdetta dell’iscrizione «[title]»]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.title">
+<it><![CDATA[Disdici l’iscrizione]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.cancel">
+<it><![CDATA[Non disdire]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.ok">
+<it><![CDATA[Disdici l’iscrizione]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.info" html="true">
+<it><![CDATA[Vuoi ritirare la disdetta della tua iscrizione <b>[title]</b>? Questo potrebbe comportare la continuazione dei pagamenti periodici.]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.text">
+<it><![CDATA[Ritira la disdetta dell’iscrizione «[title]»]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.title">
+<it><![CDATA[Ritira la disdetta dell’iscrizione]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.cancel">
+<it><![CDATA[Annulla]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.ok">
+<it><![CDATA[Ritira la disdetta]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.info.no.memberships">
+<it><![CDATA[Al momento non ci sono iscrizioni nel tuo profilo utente.]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.showcontent.title">
+<it><![CDATA[Iscrizione «[title]»]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.cancel_confirm">
+<it><![CDATA[(Disdetta richiesta: fai clic sul link di conferma nell’e-mail)]]></it>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.abortcancel_confirm">
+<it><![CDATA[(Ritiro della disdetta richiesto: fai clic sul link di conferma nell’e-mail)]]></it>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>
