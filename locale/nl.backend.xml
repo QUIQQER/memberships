@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.membershipssearchpopup.title">
+<nl><![CDATA[Lidmaatschapsbeheer]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanagerpanel.title">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.addmembership">
+<nl><![CDATA[Nieuw lidmaatschap]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.editmembership">
+<nl><![CDATA[Bewerken]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.removemembership">
+<nl><![CDATA[Verwijderen]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.title">
+<nl><![CDATA[Titel]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.description">
+<nl><![CDATA[Beschrijving]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.duration">
+<nl><![CDATA[Looptijd]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.userCount">
+<nl><![CDATA[Gebruikers]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.autoExtend">
+<nl><![CDATA[Automatisch verlengen]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.title">
+<nl><![CDATA[Nieuw lidmaatschap]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.title.info">
+<nl><![CDATA[Voer een titel voor het lidmaatschap in]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.groups.info">
+<nl><![CDATA[Kies minstens één groep voor dit lidmaatschap]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.confirm.btn.text">
+<nl><![CDATA[Lidmaatschap aanmaken]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.confirm.btn">
+<nl><![CDATA[Klik om een lidmaatschap met de opgegeven titel aan te maken]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.deletememberships.popup.title">
+<nl><![CDATA[Lidmaatschappen verwijderen]]></nl>
+            </locale>
+            <locale name="controls.membershipsmanager.deletememberships.popup.info">
+<nl><![CDATA[Weet u zeker dat u de volgende lidmaatschappen definitief wilt verwijderen? Dat kan alleen wanneer deze lidmaatschappen geen leden meer hebben.<br><br>[memberships]]]></nl>
+            </locale>
+            <locale name="controls.membership.title">
+<nl><![CDATA[M - [title]]]></nl>
+            </locale>
+            <locale name="controls.membership.category.settings">
+<nl><![CDATA[Basisinstellingen]]></nl>
+            </locale>
+            <locale name="controls.membership.category.users">
+<nl><![CDATA[Gebruikers]]></nl>
+            </locale>
+            <locale name="controls.membership.category.usersArchive">
+<nl><![CDATA[Gebruikersarchief]]></nl>
+            </locale>
+            <locale name="controls.membership.category.products">
+<nl><![CDATA[Producten]]></nl>
+            </locale>
+            <locale name="controls.membership.category.contracts">
+<nl><![CDATA[Contracten]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.headerSettings">
+<nl><![CDATA[Lidmaatschapsgegevens]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.labelTitle">
+<nl><![CDATA[Titel]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.labelDescription">
+<nl><![CDATA[Korte beschrijving]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.labelContent">
+<nl><![CDATA[Uitgebreide beschrijving]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.headerDuration">
+<nl><![CDATA[Looptijd instellen]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.labelDuration">
+<nl><![CDATA[Looptijd]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.labelAutoExtend">
+<nl><![CDATA[Automatisch verlengen]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.headerGroups">
+<nl><![CDATA[Groepen]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.labelGroups">
+<nl><![CDATA[Toegewezen groepen]]></nl>
+            </locale>
+            <locale name="controls.membership.template.settings.autoExtend">
+<nl><![CDATA[Bij het verstrijken van de looptijd wordt dit lidmaatschap automatisch verlengd met de ingestelde periode.]]></nl>
+            </locale>
+            <locale name="controls.membership.lock.title">
+<nl><![CDATA[Lidmaatschap is vergrendeld]]></nl>
+            </locale>
+            <locale name="controls.membership.lock.unlock.info" html="true">
+<nl><![CDATA[Een andere gebruiker bewerkt dit lidmaatschap. Om conflicten te voorkomen, kan één gebruiker tegelijk een lidmaatschap bewerken. Klik op de onderstaande knop als u het toch wilt bewerken.<br/><br/><b>Let op</b>: U kunt elkaars wijzigingen overschrijven.]]></nl>
+            </locale>
+            <locale name="controls.membership.lock.info" html="true">
+<nl><![CDATA[Een andere gebruiker bewerkt dit lidmaatschap. Om conflicten te voorkomen, kan één gebruiker tegelijk een lidmaatschap bewerken. Probeer het later opnieuw.]]></nl>
+            </locale>
+            <locale name="controls.membership.lock.btn.ignore.text">
+<nl><![CDATA[Lidmaatschap toch bewerken]]></nl>
+            </locale>
+            <locale name="controls.membership.lock.btn.close.text">
+<nl><![CDATA[Lidmaatschapsvenster sluiten]]></nl>
+            </locale>
+            <locale name="controls.membership.search.input.placeholder">
+<nl><![CDATA[Leden zoeken]]></nl>
+            </locale>
+            <locale name="controls.products.membershipselect.empty.placeholder">
+<nl><![CDATA[Nog geen lidmaatschap toegewezen]]></nl>
+            </locale>
+            <locale name="controls.settings.productsettings.package.required" html="true">
+<nl><![CDATA[Voor deze instelling is de QUIQQER-module <b>quiqqer/products</b> vereist]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.btn.createproduct">
+<nl><![CDATA[Product aanmaken]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.btn.viewproduct">
+<nl><![CDATA[Productdetails]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.id">
+<nl><![CDATA[Product-ID]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.articleNo">
+<nl><![CDATA[Artikelnummer]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.title">
+<nl><![CDATA[Producttitel]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.information" html="true">
+<nl><![CDATA[Wilt u een nieuw product maken voor het lidmaatschap <b>[title]</b>? De titel en korte beschrijving van het lidmaatschap worden automatisch overgenomen.]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.title">
+<nl><![CDATA[Nieuw product aanmaken]]></nl>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.text" html="true">
+<nl><![CDATA[Nieuw product voor lidmaatschap "[title]"]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

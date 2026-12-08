@@ -1,8 +1,7 @@
 <p>
     {locale group="quiqqer/memberships" value="templates.mail.cancelled.body" Locale=$Locale
-    name=$MembershipUser->getUser()->getName()
-    membershipTitle=$data['membershipTitle']
-    endDate=$data['cancelEndDate']
-    cancelDate=$data['cancelDate']
+    name=$MembershipUser->getUser()->getName()|escape:'html'
+    membershipTitle=$data['membershipTitle']|escape:'html'
+    endDate=$cancelEndDate|default:$data['cancelEndDate']|escape:'html'
     }
 </p>

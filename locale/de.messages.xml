@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<de><![CDATA[E-Mail zur Erinnerung an ausstehende Kündigungsbestätigung versandt.]]></de>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<de><![CDATA[Dieses Produkt-Feld kann nicht gelöscht werden, da es vom installierten Paket "quiqqer/memberships" benötigt wird.]]></de>
+            </locale>
+            <locale name="exception.handler.no.title">
+<de><![CDATA[Eine Mitgliedschaft muss einen Titel haben.]]></de>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<de><![CDATA[Eine Mitgliedschaft muss mindestens eine zugewiesene Gruppe haben.]]></de>
+            </locale>
+            <locale name="message.ajax.general.error">
+<de><![CDATA[Beim Verarbeiten Ihrer Anfrage ist ein unerwarteter Fehler aufgetreten. Bitte wenden Sie sich an einen Administrator.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<de><![CDATA[Die Mitgliedschaft konnte nicht erstellt werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<de><![CDATA[Die Mitgliedschaft <b>[title]</b> wurde erfolgreich erstellt.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<de><![CDATA[Die Mitgliedschaften konnten nicht vollständig gelöscht werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<de><![CDATA[Die Mitgliedschaft(en) wurde(n) erfolgreich gelöscht.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<de><![CDATA[Die Mitgliedschaft konnte nicht aktualisiert werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<de><![CDATA[Die Mitgliedschaft <b>[title]</b> (#[id]) wurde erfolgreich aktualisiert.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<de><![CDATA[Die Benutzer wurden der Mitgliedschaft <b>[membershipTitle]</b> (#[membershipId]) erfolgreich hinzugefügt.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<de><![CDATA[Der Benutzer konnte nicht zur Mitgliedschaft hinzugefügt werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<de><![CDATA[Die Benutzer konnten nicht aus der Mitgliedschaft entfernt werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<de><![CDATA[Die Benutzer wurden erfolgreich aus der Mitgliedschaft gelöscht.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<de><![CDATA[Der Mitgliedschaftsbenutzer konnte nicht bearbeitet werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<de><![CDATA[Der Mitgliedschafts-Benutzer <b>[membershipUserName]</b> (#[membershipUserId]) wurde erfolgreich aktualisiert.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<de><![CDATA[Die Kündigungs-Mail konnte nicht versendet werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<de><![CDATA[Die Kündigungs-Mail an Mitgliedschafts-Benutzer <b>[membershipUserName]</b> (#[membershipUserId]) wurde erfolgreich versandt.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<de><![CDATA[Bitte loggen Sie sich ein, um Ihre Mitgliedschaft zu kündigen.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<de><![CDATA[Die Mitgliedschaft konnte nicht gekündigt werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<de><![CDATA[Die Kündigung der Mitgliedschaft wurde erfolgreich beantragt. <b>Sie erhalten eine E-Mail mit weiteren Anweisungen zur Bestätigung der Kündigung!</b>]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<de><![CDATA[Bitte loggen Sie sich ein, um die Kündigung Ihrer Mitgliedschaft aufzuheben.]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<de><![CDATA[Die Kündigung der Mitgliedschaft konnte nicht aufgehoben werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<de><![CDATA[Die Aufhebung der Kündigung Ihrer Mitgliedschaft wurde erfolgreich beantragt. <b>Sie erhalten eine E-Mail mit weiteren Anweisungen zur Bestätigung dieses Vorgangs!</b>]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<de><![CDATA[Das Produkt konnte nicht erstellt werden:<br><br>[error]]]></de>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<de><![CDATA[Das Produkt wurde erfolgreich erstellt.]]></de>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<de><![CDATA[Eine Mitgliedschaft kann nicht bearbeitet werden, wenn sie gerade durch einen anderen Benutzer gesperrt ist.]]></de>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<de><![CDATA[Die Dauer einer Mitgliedschaft darf 1 nicht unterschreiten.]]></de>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<de><![CDATA[Der Benutzer mit der ID #[userId] ist nicht in dieser Mitgliedschaft.]]></de>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<de><![CDATA[Eine Mitgliedschaft kann nur gelöscht werden, wenn sie keine Mitglieder mehr hat. Bitte entfernen Sie vor dem Löschen alle Mitglieder aus der Mitgliedschaft.]]></de>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<de><![CDATA[Ein Mitgliedschafts-Benutzer muss einem QUIQQER-Benutzer zugeordnet sein.]]></de>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<de><![CDATA[Ein Mitgliedschafts-Benutzer muss einer Mitgliedschaft zugeordnet sein.]]></de>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<de><![CDATA[Der Benutzer <b>[userName]</b> (#[userId]) ist bereits in dieser Mitgliedschaft.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<de><![CDATA[Diese Mitgliedschaft ist bereits gekündigt.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<de><![CDATA[Der Kündigungsprozess für diese Mitgliedschaft wurde noch nicht gestartet.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<de><![CDATA[Der Prüf-Hash für die Mitgliedschafts-Kündigung ist fehlerhaft.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<de><![CDATA[#[id] - Die Datumsangaben für den Start- oder Endzeitpunkt sind in einem inkorrekten Format.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<de><![CDATA[#[id] - Der Startzeitpunkt darf nicht nach dem Endzeitpunkt liegen.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<de><![CDATA[Es können keine E-Mails an den Mitgliedschafts-Benutzer gesendet werden, da er keine eingetragene E-Mail-Adresse hat.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<de><![CDATA[Eine Mitgliedschaft kann nur vom Mitgliedschafts-Benutzer selbst gekündigt werden.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<de><![CDATA[Die Kündigung dieser Mitgliedschaft kann nicht rückgängig gemacht werden.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<de><![CDATA[Sie können diese Mitgliedschaft nicht kündigen, da mit Ihrem Benutzerkonto keine oder keine gültige E-Mail-Adresse verknüpft ist. Bitte wenden Sie sich an einen Administrator.]]></de>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<de><![CDATA[Sie können die Kündigung Ihrer Mitgliedschaft nicht aufheben, da mit Ihrem Benutzerkonto keine oder keine gültige E-Mail-Adresse verknüpft ist. Bitte wenden Sie sich an einen Administrator.]]></de>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<de><![CDATA[Sie haben Ihre Mitgliedschaft am [addedDate] abgeschlossen. Wenn Sie diese nicht bis zum [cancelUntilDate] kündigen, verlängert sie sich am [cycleEndDate] automatisch bis zum [nextCycleEndDate].]]></de>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<de><![CDATA[Sie haben Ihre Mitgliedschaft am [addedDate] abgeschlossen. Sofern Sie diese nicht kündigen, verlängert sie sich am [cycleEndDate] automatisch bis zum [nextCycleEndDate].]]></de>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<de><![CDATA[Sie haben Ihre Mitgliedschaft am [addedDate] abgeschlossen und können diese jederzeit kündigen.]]></de>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<de><![CDATA[Die Kündigungsfrist für den aktuellen Turnus ([cycleBeginDate] bis [cycleEndDate]) ist am [cancelUntilDate] abgelaufen. Ihre Mitgliedschaft wird daher am [cycleEndDate] automatisch bis zum [nextCycleEndDate] verlängert.]]></de>
+            </locale>
+            <locale name="verification.cancel.success">
+<de><![CDATA[Die Kündigung Ihrer Mitgliedschaft war erfolgreich! Sie erhalten noch eine separate E-Mail mit der Bestätigung Ihrer Kündigung.]]></de>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<de><![CDATA[Bei der Kündigung Ihrer Mitgliedschaft ist ein Fehler aufgetreten. Bitte starten Sie den Kündigungsvorgang erneut oder kontaktieren Sie einen Administrator.]]></de>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<de><![CDATA[Die Gültigkeit Ihres Kündigungs-Links ist leider abgelaufen. Bitte starten Sie den Kündigungsvorgang erneut.]]></de>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<de><![CDATA[Die Mitgliedschaft wurde bereits gekündigt.]]></de>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<de><![CDATA[Die Kündigung Ihrer Mitgliedschaft "[membershipTitle]" wurde erfolgreich zurückgezogen! Die Mitgliedschaft erneuert sich weiterhin automatisch am [endDate].]]></de>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<de><![CDATA[Die Kündigung Ihrer Mitgliedschaft "[membershipTitle]" wurde erfolgreich zurückgezogen. Sie läuft automatisch zum [endDate] aus.]]></de>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<de><![CDATA[Beim Zurückziehen Ihrer Kündigung ist ein Fehler aufgetreten. Bitte starten Sie den Vorgang erneut oder kontaktieren Sie einen Administrator.]]></de>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<de><![CDATA[Die Gültigkeit des Links zur Bestätigung des Zurückziehens Ihrer Kündigung ist leider abgelaufen. Bitte starten Sie den Vorgang erneut.]]></de>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<de><![CDATA[Die Kündigung der Mitgliedschaft wurde bereits zurückgezogen.]]></de>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<de><![CDATA[Kündigung der Mitgliedschaft automatisch zurückgezogen, da die Kündigung durch den Benutzer nicht bestätigt wurde.]]></de>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

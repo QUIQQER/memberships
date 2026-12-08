@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.profile.userprofile.template.header">
+<pl><![CDATA[Moje członkostwa]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembership">
+<pl><![CDATA[Członkostwo]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembershipData">
+<pl><![CDATA[Szczegóły]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelAddedDate">
+<pl><![CDATA[Członek od]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.autoExtend">
+<pl><![CDATA[Automatyczne przedłużenie dnia]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.noAutoExtend">
+<pl><![CDATA[Członkostwo wygasa]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.cancelled">
+<pl><![CDATA[Wygasa dnia]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.endDate.infinite">
+<pl><![CDATA[-]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelStatus">
+<pl><![CDATA[Status]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.cancelled">
+<pl><![CDATA[wypowiedziane]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.active">
+<pl><![CDATA[aktywne]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.cancel.text">
+<pl><![CDATA[Zrezygnuj z członkostwa]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.abortcancel.text">
+<pl><![CDATA[Wycofaj rezygnację]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.title">
+<pl><![CDATA[Informacje o okresie obowiązywania umowy]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.text">
+<pl><![CDATA[Okres obowiązywania umowy i rezygnacja]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.btn_title">
+<pl><![CDATA[Informacje o okresie obowiązywania umowy]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.info" html="true">
+<pl><![CDATA[Czy chcesz zrezygnować z członkostwa <b>[title]</b>? Wygaśnie ono dnia <b>[endDate]</b>. Do tego czasu możesz korzystać ze wszystkich korzyści oraz w dowolnym momencie wycofać rezygnację.]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.text">
+<pl><![CDATA[Rezygnacja z członkostwa „[title]”]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.title">
+<pl><![CDATA[Zrezygnuj z członkostwa]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.cancel">
+<pl><![CDATA[Nie rezygnuj]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.ok">
+<pl><![CDATA[Zrezygnuj z członkostwa]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.info" html="true">
+<pl><![CDATA[Czy chcesz wycofać rezygnację z członkostwa <b>[title]</b>? Może to spowodować dalsze naliczanie płatności okresowych.]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.text">
+<pl><![CDATA[Wycofaj rezygnację z członkostwa „[title]”]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.title">
+<pl><![CDATA[Wycofaj rezygnację z członkostwa]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.cancel">
+<pl><![CDATA[Anuluj]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.ok">
+<pl><![CDATA[Wycofaj rezygnację]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.info.no.memberships">
+<pl><![CDATA[W Twoim profilu użytkownika nie ma obecnie żadnych członkostw.]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.showcontent.title">
+<pl><![CDATA[Członkostwo „[title]”]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.cancel_confirm">
+<pl><![CDATA[(Złożono rezygnację — kliknij link potwierdzający w e-mailu)]]></pl>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.abortcancel_confirm">
+<pl><![CDATA[(Złożono wniosek o wycofanie rezygnacji — kliknij link potwierdzający w e-mailu)]]></pl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

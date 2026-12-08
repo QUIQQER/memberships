@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.profile.userprofile.template.header">
+<fr><![CDATA[Mes adhésions]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembership">
+<fr><![CDATA[Adhésion]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembershipData">
+<fr><![CDATA[Détails]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelAddedDate">
+<fr><![CDATA[Membre depuis le]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.autoExtend">
+<fr><![CDATA[Renouvellement automatique le]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.noAutoExtend">
+<fr><![CDATA[L’adhésion prend fin le]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.cancelled">
+<fr><![CDATA[Prend fin le]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.endDate.infinite">
+<fr><![CDATA[-]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelStatus">
+<fr><![CDATA[Statut]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.cancelled">
+<fr><![CDATA[résiliée]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.active">
+<fr><![CDATA[active]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.cancel.text">
+<fr><![CDATA[Résilier l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.abortcancel.text">
+<fr><![CDATA[Retirer la résiliation]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.title">
+<fr><![CDATA[Informations sur la durée du contrat]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.text">
+<fr><![CDATA[Durée du contrat et résiliation]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.btn_title">
+<fr><![CDATA[Informations sur la durée du contrat]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.info" html="true">
+<fr><![CDATA[Voulez-vous résilier votre adhésion <b>[title]</b> ? Elle prendra fin le <b>[endDate]</b>. Jusqu’à cette date, vous pourrez continuer à profiter de tous ses avantages et retirer votre résiliation à tout moment.]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.text">
+<fr><![CDATA[Résiliation de l’adhésion « [title] »]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.title">
+<fr><![CDATA[Résilier l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.cancel">
+<fr><![CDATA[Ne pas résilier]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.ok">
+<fr><![CDATA[Résilier l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.info" html="true">
+<fr><![CDATA[Voulez-vous retirer la résiliation de votre adhésion <b>[title]</b> ? Cela peut entraîner la poursuite des paiements périodiques.]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.text">
+<fr><![CDATA[Retirer la résiliation de l’adhésion « [title] »]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.title">
+<fr><![CDATA[Retirer la résiliation de l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.cancel">
+<fr><![CDATA[Annuler]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.ok">
+<fr><![CDATA[Retirer la résiliation]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.info.no.memberships">
+<fr><![CDATA[Votre profil utilisateur ne contient actuellement aucune adhésion.]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.showcontent.title">
+<fr><![CDATA[Adhésion « [title] »]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.cancel_confirm">
+<fr><![CDATA[(Résiliation demandée : cliquez sur le lien de confirmation dans l’e-mail)]]></fr>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.abortcancel_confirm">
+<fr><![CDATA[(Retrait de résiliation demandé : cliquez sur le lien de confirmation dans l’e-mail)]]></fr>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

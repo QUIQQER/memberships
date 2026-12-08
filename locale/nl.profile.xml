@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.profile.userprofile.template.header">
+<nl><![CDATA[Mijn lidmaatschappen]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembership">
+<nl><![CDATA[Lidmaatschap]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembershipData">
+<nl><![CDATA[Details]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelAddedDate">
+<nl><![CDATA[Lid sinds]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.autoExtend">
+<nl><![CDATA[Automatische verlenging op]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.noAutoExtend">
+<nl><![CDATA[Lidmaatschap eindigt op]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.cancelled">
+<nl><![CDATA[Eindigt op]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.endDate.infinite">
+<nl><![CDATA[-]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelStatus">
+<nl><![CDATA[Status]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.cancelled">
+<nl><![CDATA[opgezegd]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.active">
+<nl><![CDATA[actief]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.cancel.text">
+<nl><![CDATA[Lidmaatschap opzeggen]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.abortcancel.text">
+<nl><![CDATA[Opzegging intrekken]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.title">
+<nl><![CDATA[Informatie over de contractduur]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.text">
+<nl><![CDATA[Contractduur en opzegging]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.btn_title">
+<nl><![CDATA[Informatie over de contractduur]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.info" html="true">
+<nl><![CDATA[Weet u zeker dat u uw lidmaatschap <b>[title]</b> wilt opzeggen? Uw lidmaatschap loopt af op <b>[endDate]</b>. Tot dan kunt u alle voordelen blijven gebruiken en de opzegging op elk moment intrekken.]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.text">
+<nl><![CDATA[Lidmaatschap "[title]" opzeggen]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.title">
+<nl><![CDATA[Lidmaatschap opzeggen]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.cancel">
+<nl><![CDATA[Lidmaatschap behouden]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.ok">
+<nl><![CDATA[Lidmaatschap opzeggen]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.info" html="true">
+<nl><![CDATA[Weet u zeker dat u de opzegging van uw lidmaatschap <b>[title]</b> wilt intrekken? Dit kan betekenen dat periodieke betalingen blijven doorlopen.]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.text">
+<nl><![CDATA[Opzegging van lidmaatschap "[title]" intrekken]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.title">
+<nl><![CDATA[Opzegging van lidmaatschap intrekken]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.cancel">
+<nl><![CDATA[Annuleren]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.ok">
+<nl><![CDATA[Opzegging intrekken]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.info.no.memberships">
+<nl><![CDATA[U hebt momenteel geen lidmaatschappen.]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.showcontent.title">
+<nl><![CDATA[Lidmaatschap "[title]"]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.cancel_confirm">
+<nl><![CDATA[(Opzegging aangevraagd. Klik op de bevestigingslink in de e-mail.)]]></nl>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.abortcancel_confirm">
+<nl><![CDATA[(Intrekking aangevraagd. Klik op de bevestigingslink in de e-mail.)]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.membershipusers.tbl.btn.adduser">
+<pt><![CDATA[Adicionar utilizadores]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.removeuser">
+<pt><![CDATA[Remover utilizadores da adesão]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.edit">
+<pt><![CDATA[Editar utilizador]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.actions">
+<pt><![CDATA[Ações]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.openContract">
+<pt><![CDATA[Abrir contrato]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.openUser">
+<pt><![CDATA[Abrir utilizador]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.userId">
+<pt><![CDATA[ID do utilizador]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.username">
+<pt><![CDATA[Nome de utilizador]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.userFirstname">
+<pt><![CDATA[Nome]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.userLastname">
+<pt><![CDATA[Apelido]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.addedDate">
+<pt><![CDATA[Membro desde]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.beginDate">
+<pt><![CDATA[Início do período atual]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.status">
+<pt><![CDATA[Estado]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.endDate">
+<pt><![CDATA[Fim do período atual]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.extendCounter">
+<pt><![CDATA[Renovações automáticas]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.contractId">
+<pt><![CDATA[ID do contrato]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.info" html="true">
+<pt><![CDATA[Pretende remover permanentemente os seguintes utilizadores da adesão? Perderão todas as permissões concedidas por esta adesão.<br><br>[users]]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.title">
+<pt><![CDATA[Remover utilizadores da adesão]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.text">
+<pt><![CDATA[Pretende remover os utilizadores da adesão?]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.remove.btn">
+<pt><![CDATA[Remover]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.cancel.btn">
+<pt><![CDATA[Cancelar]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.edit.popup.title">
+<pt><![CDATA[Editar membro]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.edit.popup.save.btn">
+<pt><![CDATA[Guardar]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.status.cancelled">
+<pt><![CDATA[cancelada]]></pt>
+            </locale>
+            <locale name="controls.membershipusers.tbl.status.active">
+<pt><![CDATA[ativa]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuseredit.template.cancelled">
+<pt><![CDATA[Cancelada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.btn.history">
+<pt><![CDATA[Histórico]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.header.archiveDate">
+<pt><![CDATA[Data de arquivo]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.header.archiveReason">
+<pt><![CDATA[Motivo do arquivo]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.deleted">
+<pt><![CDATA[Eliminado manualmente]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.cancelled">
+<pt><![CDATA[Cancelamento]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.expired">
+<pt><![CDATA[Adesão expirada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.user_deleted">
+<pt><![CDATA[Utilizador do QUIQQER associado eliminado]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.template.userLabel">
+<pt><![CDATA[Utilizador]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.template.membershipLabel">
+<pt><![CDATA[Adesão]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.footer">
+<pt><![CDATA[executado por [user]]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.created">
+<pt><![CDATA[Adicionado à adesão]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.updated">
+<pt><![CDATA[Dados da adesão atualizados]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_start">
+<pt><![CDATA[Cancelamento solicitado]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_system">
+<pt><![CDATA[Adesão cancelada pelo sistema]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_confirm">
+<pt><![CDATA[Cancelamento confirmado]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancelled">
+<pt><![CDATA[Adesão cancelada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.expired">
+<pt><![CDATA[Adesão expirada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.deleted">
+<pt><![CDATA[Removido da adesão]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.archived">
+<pt><![CDATA[Membro arquivado]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.extended">
+<pt><![CDATA[Adesão prolongada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_by_edit">
+<pt><![CDATA[Cancelamento por um administrador]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.uncancel_by_edit">
+<pt><![CDATA[Cancelamento anulado por um administrador]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.misc">
+<pt><![CDATA[Informações adicionais]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_abort_start">
+<pt><![CDATA[Retirada do cancelamento solicitada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_abort_confirm">
+<pt><![CDATA[Retirada do cancelamento confirmada]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.btn.extraData">
+<pt><![CDATA[Dados adicionais]]></pt>
+            </locale>
+            <locale name="controls.membershipuserhistory.extraData.popup.title">
+<pt><![CDATA[Dados adicionais]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuserhistorypopup.title">
+<pt><![CDATA[Histórico do membro]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuseredit.template.header">
+<pt><![CDATA[Membro [name] (#[id])]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuseredit.template.info">
+<pt><![CDATA[Aqui pode ajustar o período atual da adesão ou marcá-la como cancelada para o utilizador.]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuseredit.btn.save">
+<pt><![CDATA[Guardar dados do utilizador]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuseredit.cancelmail.popup.info">
+<pt><![CDATA[Cancelou manualmente a adesão do utilizador. Pretende enviar-lhe uma confirmação do cancelamento?]]></pt>
+            </locale>
+            <locale name="controls.users.membershipuseredit.cancelmail.popup.title">
+<pt><![CDATA[Enviar confirmação de cancelamento]]></pt>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

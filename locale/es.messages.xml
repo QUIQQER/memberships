@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<es><![CDATA[Se ha enviado un correo para recordar que la confirmación de baja está pendiente.]]></es>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<es><![CDATA[No se puede eliminar este campo de producto porque lo necesita el paquete instalado "quiqqer/memberships".]]></es>
+            </locale>
+            <locale name="exception.handler.no.title">
+<es><![CDATA[La membresía debe tener un título.]]></es>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<es><![CDATA[La membresía debe tener al menos un grupo asignado.]]></es>
+            </locale>
+            <locale name="message.ajax.general.error">
+<es><![CDATA[Se ha producido un error inesperado al procesar tu solicitud. Contacta con un administrador.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<es><![CDATA[No se ha podido crear la membresía:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<es><![CDATA[La membresía <b>[title]</b> se ha creado correctamente.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<es><![CDATA[No se han podido eliminar todas las membresías:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<es><![CDATA[Las membresías se han eliminado correctamente.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<es><![CDATA[No se ha podido actualizar la membresía:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<es><![CDATA[La membresía <b>[title]</b> (#[id]) se ha actualizado correctamente.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<es><![CDATA[Se han añadido los usuarios a la membresía <b>[membershipTitle]</b> (#[membershipId]).]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<es><![CDATA[No se ha podido añadir el usuario a la membresía:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<es><![CDATA[No se han podido eliminar los usuarios de la membresía:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<es><![CDATA[Los usuarios se han eliminado de la membresía.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<es><![CDATA[No se ha podido actualizar el miembro:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<es><![CDATA[El miembro <b>[membershipUserName]</b> (#[membershipUserId]) se ha actualizado correctamente.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<es><![CDATA[No se ha podido enviar el correo de baja:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<es><![CDATA[Se ha enviado el correo de baja al miembro <b>[membershipUserName]</b> (#[membershipUserId]).]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<es><![CDATA[Inicia sesión para dar de baja tu membresía.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<es><![CDATA[No se ha podido dar de baja la membresía:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<es><![CDATA[Se ha solicitado la baja de tu membresía. <b>Recibirás un correo con instrucciones para confirmar la baja.</b>]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<es><![CDATA[Inicia sesión para retirar la solicitud de baja de tu membresía.]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<es><![CDATA[No se ha podido retirar la solicitud de baja de la membresía:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<es><![CDATA[Se ha solicitado retirar la baja de tu membresía. <b>Recibirás un correo con instrucciones para confirmar la retirada.</b>]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<es><![CDATA[No se ha podido crear el producto:<br><br>[error]]]></es>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<es><![CDATA[El producto se ha creado correctamente.]]></es>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<es><![CDATA[No se puede editar una membresía mientras esté bloqueada por otro usuario.]]></es>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<es><![CDATA[La duración de una membresía debe ser de al menos 1.]]></es>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<es><![CDATA[El usuario con ID #[userId] no pertenece a esta membresía.]]></es>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<es><![CDATA[Solo se puede eliminar una membresía si ya no tiene miembros. Elimina a todos sus miembros antes de borrar la membresía.]]></es>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<es><![CDATA[Cada miembro debe estar vinculado a un usuario de QUIQQER.]]></es>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<es><![CDATA[Cada miembro debe estar vinculado a una membresía.]]></es>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<es><![CDATA[El usuario <b>[userName]</b> (#[userId]) ya pertenece a esta membresía.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<es><![CDATA[Esta membresía ya está cancelada.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<es><![CDATA[Todavía no se ha iniciado el proceso de baja de esta membresía.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<es><![CDATA[El hash de verificación de la baja de esta membresía no es válido.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<es><![CDATA[#[id] - Las fechas de inicio o fin tienen un formato incorrecto.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<es><![CDATA[#[id] - El inicio no puede ser posterior al final.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<es><![CDATA[No se pueden enviar correos al miembro porque no tiene una dirección de correo electrónico registrada.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<es><![CDATA[Solo el propio miembro puede dar de baja su membresía.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<es><![CDATA[No se puede retirar la baja de esta membresía.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<es><![CDATA[No puedes dar de baja esta membresía porque tu cuenta no tiene una dirección de correo electrónico válida. Contacta con un administrador.]]></es>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<es><![CDATA[No puedes retirar la baja de tu membresía porque tu cuenta no tiene una dirección de correo electrónico válida. Contacta con un administrador.]]></es>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<es><![CDATA[Te inscribiste el [addedDate]. Si no das de baja la membresía a más tardar el [cancelUntilDate], tu membresía se renovará automáticamente el [cycleEndDate] hasta el [nextCycleEndDate].]]></es>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<es><![CDATA[Te inscribiste el [addedDate]. Si no das de baja la membresía, se renovará automáticamente el [cycleEndDate] hasta el [nextCycleEndDate].]]></es>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<es><![CDATA[Te inscribiste el [addedDate] y puedes dar de baja tu membresía en cualquier momento.]]></es>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<es><![CDATA[El plazo para dar de baja la membresía en el periodo actual (del [cycleBeginDate] al [cycleEndDate]) venció el [cancelUntilDate]. Por ello, se renovará automáticamente el [cycleEndDate] hasta el [nextCycleEndDate].]]></es>
+            </locale>
+            <locale name="verification.cancel.success">
+<es><![CDATA[La baja de tu membresía se ha confirmado. Recibirás la confirmación en otro correo electrónico.]]></es>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<es><![CDATA[Se ha producido un error al dar de baja tu membresía. Inicia de nuevo el proceso de baja o contacta con un administrador.]]></es>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<es><![CDATA[El enlace para confirmar la baja ha caducado. Inicia de nuevo el proceso de baja.]]></es>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<es><![CDATA[La membresía ya está cancelada.]]></es>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<es><![CDATA[Se ha retirado la baja de tu membresía «[membershipTitle]». La membresía seguirá renovándose automáticamente el [endDate].]]></es>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<es><![CDATA[Se ha retirado la baja de tu membresía «[membershipTitle]». Finalizará automáticamente el [endDate].]]></es>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<es><![CDATA[Se ha producido un error al retirar la baja de tu membresía. Inicia de nuevo el proceso o contacta con un administrador.]]></es>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<es><![CDATA[El enlace para confirmar la retirada de la baja ha caducado. Inicia de nuevo el proceso.]]></es>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<es><![CDATA[La baja de la membresía ya se ha retirado.]]></es>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<es><![CDATA[La baja de la membresía se ha retirado automáticamente porque el usuario no la confirmó.]]></es>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php,js">
+            <locale name="permission.quiqqer.memberships._header">
+<pt><![CDATA[Adesões]]></pt>
+            </locale>
+            <locale name="permission.quiqqer.memberships.mcp">
+<pt><![CDATA[Pode utilizar adesões através de MCP]]></pt>
+            </locale>
+            <locale name="permission.quiqqer.memberships.create">
+<pt><![CDATA[Pode criar novas adesões]]></pt>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit">
+<pt><![CDATA[Pode editar adesões (apenas os dados, não os membros)]]></pt>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit_users">
+<pt><![CDATA[Pode gerir membros (adicionar, editar e eliminar)]]></pt>
+            </locale>
+            <locale name="permission.quiqqer.memberships.delete">
+<pt><![CDATA[Pode eliminar adesões]]></pt>
+            </locale>
+            <locale name="permission.quiqqer.memberships.force_edit">
+<pt><![CDATA[Pode desbloquear e editar painéis de adesão que outro utilizador esteja a editar]]></pt>
+            </locale>
+            <locale name="settings.menu.title">
+<pt><![CDATA[Adesões]]></pt>
+            </locale>
+            <locale name="settings.category.title">
+<pt><![CDATA[Definições]]></pt>
+            </locale>
+            <locale name="settings.membershipusers.title">
+<pt><![CDATA[Adesões]]></pt>
+            </locale>
+            <locale name="settings.extendMode.title">
+<pt><![CDATA[Renovação de adesões para membros ativos]]></pt>
+            </locale>
+            <locale name="settings.extendMode.description">
+<pt><![CDATA[Determina como é prolongada a duração de uma adesão quando é adicionado um utilizador que já é membro ativo.]]></pt>
+            </locale>
+            <locale name="settings.extendMode.option.reset">
+<pt><![CDATA[Repor as datas de início e fim como se o utilizador acabasse de aderir]]></pt>
+            </locale>
+            <locale name="settings.extendMode.option.prolong">
+<pt><![CDATA[Prolongar a data de fim pela duração da adesão]]></pt>
+            </locale>
+            <locale name="settings.durationMode.title">
+<pt><![CDATA[Precisão da duração das adesões]]></pt>
+            </locale>
+            <locale name="settings.durationMode.description">
+<pt><![CDATA[Determina a precisão do cálculo da duração das adesões. Com o cálculo <b>Exato</b>, também é possível utilizar <b>minutos</b> e <b>horas</b>.]]></pt>
+            </locale>
+            <locale name="settings.durationMode.option.day">
+<pt><![CDATA[Por dias (a duração é arredondada para o dia inteiro seguinte)]]></pt>
+            </locale>
+            <locale name="settings.durationMode.option.exact">
+<pt><![CDATA[Exato (a duração é calculada ao segundo)]]></pt>
+            </locale>
+            <locale name="settings.cancelDuration.title">
+<pt><![CDATA[Validade da ligação de confirmação de cancelamento]]></pt>
+            </locale>
+            <locale name="settings.cancelDuration.description" html="true">
+<pt><![CDATA[Determina durante quanto tempo é válida a ligação para confirmar o cancelamento de uma adesão. Indique o valor em <b>minutos</b>.]]></pt>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.title">
+<pt><![CDATA[E-mail na renovação automática]]></pt>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.description">
+<pt><![CDATA[Enviar um e-mail ao utilizador quando a adesão for renovada automaticamente]]></pt>
+            </locale>
+            <locale name="settings.sendManualExtendMail.title">
+<pt><![CDATA[E-mail na renovação manual]]></pt>
+            </locale>
+            <locale name="settings.sendManualExtendMail.description">
+<pt><![CDATA[Enviar um e-mail ao utilizador quando a adesão for prolongada manualmente. Considera-se prolongamento manual a alteração da data de fim por um administrador ou a adição de um utilizador a uma adesão de que já faz parte.]]></pt>
+            </locale>
+            <locale name="settings.linkWithContracts.title">
+<pt><![CDATA[Associar a contratos]]></pt>
+            </locale>
+            <locale name="settings.linkWithContracts.description" html="true">
+<pt><![CDATA[As adesões criadas a partir da mesma encomenda que um contrato são associadas a esse contrato. Ao cancelar a adesão, o contrato também pode ser cancelado, dependendo da definição no módulo de contratos. Da mesma forma, ao cancelar um contrato, a adesão associada do utilizador também é cancelada. Requer a instalação de <b>quiqqer/contracts</b>.]]></pt>
+            </locale>
+            <locale name="settings.cancelReminderDays.title">
+<pt><![CDATA[Lembrete de confirmação de cancelamento após X dias]]></pt>
+            </locale>
+            <locale name="settings.cancelReminderDays.description" html="true">
+<pt><![CDATA[Número de <b>dias</b> após os quais os membros recebem um e-mail a lembrar as confirmações de cancelamento pendentes. Depois de a ligação expirar, o cancelamento continua por confirmar.<br/><br/>O valor <b>0</b> significa que <b>não</b> é enviado qualquer lembrete.]]></pt>
+            </locale>
+            <locale name="settings.dateformat.title">
+<pt><![CDATA[Formato de data]]></pt>
+            </locale>
+            <locale name="settings.dateFormatShort.title">
+<pt><![CDATA[Formato de data (curto)]]></pt>
+            </locale>
+            <locale name="settings.dateFormatShort.description" html="true">
+<pt><![CDATA[Formato curto utilizado nas mensagens ao utilizador quando <b>Precisão da duração das adesões</b> está definida como <b>Por dias</b>.<br><br>Consulte os marcadores disponíveis em <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></pt>
+            </locale>
+            <locale name="settings.dateFormatLong.title">
+<pt><![CDATA[Formato de data (longo)]]></pt>
+            </locale>
+            <locale name="settings.dateFormatLong.description" html="true">
+<pt><![CDATA[Formato longo utilizado nas mensagens ao utilizador quando <b>Precisão da duração das adesões</b> está definida como <b>Exato</b>.<br><br>Consulte os marcadores disponíveis em <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></pt>
+            </locale>
+            <locale name="settings.products.title">
+<pt><![CDATA[Produtos]]></pt>
+            </locale>
+            <locale name="settings.categoryId.title">
+<pt><![CDATA[Categoria de produtos para adesões]]></pt>
+            </locale>
+            <locale name="settings.categoryId.description" html="true">
+<pt><![CDATA[Categoria predefinida para todos os produtos criados automaticamente a partir de adesões.]]></pt>
+            </locale>
+            <locale name="settings.viewDataMode.title">
+<pt><![CDATA[Origem da informação apresentada ao utilizador]]></pt>
+            </locale>
+            <locale name="settings.viewDataMode.description" html="true">
+<pt><![CDATA[Determina a origem do <b>título</b>, da <b>breve descrição</b> e, quando aplicável, da <b>descrição detalhada</b> apresentados ao membro na área pública do site.]]></pt>
+            </locale>
+            <locale name="settings.viewDataMode.option.membership">
+<pt><![CDATA[Adesão]]></pt>
+            </locale>
+            <locale name="settings.viewDataMode.option.product">
+<pt><![CDATA[Produto (se estiver associado; requer quiqqer/products)]]></pt>
+            </locale>
+            <locale name="settings.defaultMembershipId.title">
+<pt><![CDATA[Adesão predefinida]]></pt>
+            </locale>
+            <locale name="settings.defaultMembershipId.description">
+<pt><![CDATA[Adesão à qual são adicionados automaticamente todos os utilizadores do sistema. Os utilizadores não a podem cancelar.]]></pt>
+            </locale>
+            <locale name="settings.membershipFieldId.title">
+<pt><![CDATA[Campo de produto para a adesão]]></pt>
+            </locale>
+            <locale name="settings.membershipFieldId.description">
+<pt><![CDATA[Define o campo de produto utilizado para associar uma adesão a um produto.]]></pt>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>
