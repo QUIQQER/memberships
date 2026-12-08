@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.membershipssearchpopup.title">
+<fr><![CDATA[Gestion des adhésions]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanagerpanel.title">
+<fr><![CDATA[Adhésions]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.addmembership">
+<fr><![CDATA[Nouvelle adhésion]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.editmembership">
+<fr><![CDATA[Modifier]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.btn.removemembership">
+<fr><![CDATA[Supprimer]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.title">
+<fr><![CDATA[Titre]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.description">
+<fr><![CDATA[Description]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.duration">
+<fr><![CDATA[Durée]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.userCount">
+<fr><![CDATA[Utilisateurs]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.tbl.header.autoExtend">
+<fr><![CDATA[Renouveler automatiquement]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.title">
+<fr><![CDATA[Nouvelle adhésion]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.title.info">
+<fr><![CDATA[Saisissez un titre pour l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.groups.info">
+<fr><![CDATA[Sélectionnez au moins un groupe associé à cette adhésion]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.confirm.btn.text">
+<fr><![CDATA[Créer une adhésion]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.add.popup.confirm.btn">
+<fr><![CDATA[Cliquez ici pour créer une adhésion avec le titre indiqué]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.deletememberships.popup.title">
+<fr><![CDATA[Supprimer les adhésions]]></fr>
+            </locale>
+            <locale name="controls.membershipsmanager.deletememberships.popup.info">
+<fr><![CDATA[Voulez-vous supprimer définitivement les adhésions suivantes ? Cela n’est possible que si elles ne comptent plus aucun membre :<br><br>[memberships]]]></fr>
+            </locale>
+            <locale name="controls.membership.title">
+<fr><![CDATA[M - [title]]]></fr>
+            </locale>
+            <locale name="controls.membership.category.settings">
+<fr><![CDATA[Paramètres de base]]></fr>
+            </locale>
+            <locale name="controls.membership.category.users">
+<fr><![CDATA[Utilisateurs]]></fr>
+            </locale>
+            <locale name="controls.membership.category.usersArchive">
+<fr><![CDATA[Archives des utilisateurs]]></fr>
+            </locale>
+            <locale name="controls.membership.category.products">
+<fr><![CDATA[Produits]]></fr>
+            </locale>
+            <locale name="controls.membership.category.contracts">
+<fr><![CDATA[Contrats]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.headerSettings">
+<fr><![CDATA[Informations sur l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.labelTitle">
+<fr><![CDATA[Titre]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.labelDescription">
+<fr><![CDATA[Description courte]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.labelContent">
+<fr><![CDATA[Description détaillée]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.headerDuration">
+<fr><![CDATA[Paramètres de durée]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.labelDuration">
+<fr><![CDATA[Durée]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.labelAutoExtend">
+<fr><![CDATA[Renouvellement automatique]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.headerGroups">
+<fr><![CDATA[Groupes]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.labelGroups">
+<fr><![CDATA[Groupes attribués]]></fr>
+            </locale>
+            <locale name="controls.membership.template.settings.autoExtend">
+<fr><![CDATA[À son échéance, cette adhésion est automatiquement renouvelée pour la durée définie]]></fr>
+            </locale>
+            <locale name="controls.membership.lock.title">
+<fr><![CDATA[Adhésion verrouillée !]]></fr>
+            </locale>
+            <locale name="controls.membership.lock.unlock.info" html="true">
+<fr><![CDATA[Un autre utilisateur modifie actuellement cette adhésion. Pour éviter les incohérences, une seule personne devrait la modifier à la fois. Pour la modifier quand même, cliquez sur le bouton ci-dessous.<br/><br/><b>Attention :</b> vos modifications peuvent écraser celles d’un autre utilisateur ou être écrasées par les siennes.]]></fr>
+            </locale>
+            <locale name="controls.membership.lock.info" html="true">
+<fr><![CDATA[Un autre utilisateur modifie actuellement cette adhésion. Pour éviter les incohérences, une seule personne peut la modifier à la fois. Réessayez plus tard.]]></fr>
+            </locale>
+            <locale name="controls.membership.lock.btn.ignore.text">
+<fr><![CDATA[Modifier l’adhésion quand même]]></fr>
+            </locale>
+            <locale name="controls.membership.lock.btn.close.text">
+<fr><![CDATA[Fermer le panneau de l’adhésion]]></fr>
+            </locale>
+            <locale name="controls.membership.search.input.placeholder">
+<fr><![CDATA[Rechercher des membres]]></fr>
+            </locale>
+            <locale name="controls.products.membershipselect.empty.placeholder">
+<fr><![CDATA[Aucune adhésion attribuée pour le moment]]></fr>
+            </locale>
+            <locale name="controls.settings.productsettings.package.required" html="true">
+<fr><![CDATA[Ce paramètre nécessite le module QUIQQER <b>quiqqer/products</b>]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.btn.createproduct">
+<fr><![CDATA[Créer un produit]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.btn.viewproduct">
+<fr><![CDATA[Détails du produit]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.id">
+<fr><![CDATA[ID du produit]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.articleNo">
+<fr><![CDATA[N° d’article]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.tbl.header.title">
+<fr><![CDATA[Titre du produit]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.information" html="true">
+<fr><![CDATA[Voulez-vous créer un produit pour l’adhésion <b>[title]</b> ? Le titre et la description courte de l’adhésion seront automatiquement repris pour le produit.]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.title">
+<fr><![CDATA[Créer un produit]]></fr>
+            </locale>
+            <locale name="controls.products.membershipprouducts.create.popup.text" html="true">
+<fr><![CDATA[Nouveau produit pour l’adhésion « [title] »]]></fr>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

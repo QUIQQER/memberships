@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.profile.userprofile.template.header">
+<es><![CDATA[Mis membresías]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembership">
+<es><![CDATA[Membresía]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembershipData">
+<es><![CDATA[Detalles]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelAddedDate">
+<es><![CDATA[Miembro desde]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.autoExtend">
+<es><![CDATA[Renovación automática el]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.noAutoExtend">
+<es><![CDATA[La membresía finaliza]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.cancelled">
+<es><![CDATA[Finaliza el]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.endDate.infinite">
+<es><![CDATA[-]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelStatus">
+<es><![CDATA[Estado]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.cancelled">
+<es><![CDATA[cancelada]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.active">
+<es><![CDATA[activa]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.cancel.text">
+<es><![CDATA[Dar de baja la membresía]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.abortcancel.text">
+<es><![CDATA[Retirar la solicitud de baja]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.title">
+<es><![CDATA[Información sobre la duración del contrato]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.text">
+<es><![CDATA[Duración del contrato y baja]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.btn_title">
+<es><![CDATA[Información sobre la duración del contrato]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.info" html="true">
+<es><![CDATA[¿Quieres dar de baja tu membresía <b>[title]</b>? Finalizará el <b>[endDate]</b>. Hasta entonces podrás seguir disfrutando de todas sus ventajas y retirar la solicitud de baja en cualquier momento.]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.text">
+<es><![CDATA[Baja de la membresía «[title]»]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.title">
+<es><![CDATA[Dar de baja la membresía]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.cancel">
+<es><![CDATA[No dar de baja]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.ok">
+<es><![CDATA[Dar de baja la membresía]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.info" html="true">
+<es><![CDATA[¿Quieres retirar la solicitud de baja de tu membresía <b>[title]</b>? Esto puede implicar que se sigan realizando los pagos periódicos.]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.text">
+<es><![CDATA[Retirar la solicitud de baja de la membresía «[title]»]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.title">
+<es><![CDATA[Retirar la solicitud de baja de la membresía]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.cancel">
+<es><![CDATA[Cancelar]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.ok">
+<es><![CDATA[Retirar la solicitud de baja]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.info.no.memberships">
+<es><![CDATA[Actualmente no hay membresías en tu perfil de usuario.]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.showcontent.title">
+<es><![CDATA[Membresía «[title]»]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.cancel_confirm">
+<es><![CDATA[(Baja solicitada: haz clic en el enlace de confirmación del correo)]]></es>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.abortcancel_confirm">
+<es><![CDATA[(Retirada de la baja solicitada: haz clic en el enlace de confirmación del correo)]]></es>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

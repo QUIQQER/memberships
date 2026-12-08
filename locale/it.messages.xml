@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<it><![CDATA[È stata inviata un’e-mail per ricordare la conferma della disdetta in sospeso.]]></it>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<it><![CDATA[Non è possibile eliminare questo campo prodotto perché è richiesto dal pacchetto installato «quiqqer/memberships».]]></it>
+            </locale>
+            <locale name="exception.handler.no.title">
+<it><![CDATA[L’iscrizione deve avere un titolo.]]></it>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<it><![CDATA[L’iscrizione deve avere almeno un gruppo assegnato.]]></it>
+            </locale>
+            <locale name="message.ajax.general.error">
+<it><![CDATA[Si è verificato un errore imprevisto durante l’elaborazione della richiesta. Contatta un amministratore.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<it><![CDATA[Impossibile creare l’iscrizione:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<it><![CDATA[L’iscrizione <b>[title]</b> è stata creata.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<it><![CDATA[Non è stato possibile eliminare tutte le iscrizioni:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<it><![CDATA[Le iscrizioni sono state eliminate.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<it><![CDATA[Impossibile aggiornare l’iscrizione:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<it><![CDATA[L’iscrizione <b>[title]</b> (#[id]) è stata aggiornata.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<it><![CDATA[Gli utenti sono stati aggiunti all’iscrizione <b>[membershipTitle]</b> (#[membershipId]).]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<it><![CDATA[Impossibile aggiungere l’utente all’iscrizione:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<it><![CDATA[Impossibile rimuovere gli utenti dall’iscrizione:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<it><![CDATA[Gli utenti sono stati rimossi dall’iscrizione.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<it><![CDATA[Impossibile aggiornare l’utente iscritto:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<it><![CDATA[L’utente iscritto <b>[membershipUserName]</b> (#[membershipUserId]) è stato aggiornato.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<it><![CDATA[Impossibile inviare l’e-mail di disdetta:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<it><![CDATA[L’e-mail di disdetta è stata inviata all’utente iscritto <b>[membershipUserName]</b> (#[membershipUserId]).]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<it><![CDATA[Accedi per disdire la tua iscrizione.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<it><![CDATA[Impossibile disdire l’iscrizione:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<it><![CDATA[La disdetta della tua iscrizione è stata richiesta. <b>Riceverai un’e-mail con le istruzioni per confermarla.</b>]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<it><![CDATA[Accedi per ritirare la disdetta della tua iscrizione.]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<it><![CDATA[Impossibile ritirare la disdetta dell’iscrizione:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<it><![CDATA[È stato richiesto il ritiro della disdetta della tua iscrizione. <b>Riceverai un’e-mail con le istruzioni per confermarlo.</b>]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<it><![CDATA[Impossibile creare il prodotto:<br><br>[error]]]></it>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<it><![CDATA[Il prodotto è stato creato.]]></it>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<it><![CDATA[Non è possibile modificare un’iscrizione mentre è bloccata da un altro utente.]]></it>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<it><![CDATA[La durata di un’iscrizione deve essere almeno 1.]]></it>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<it><![CDATA[L’utente con ID #[userId] non fa parte di questa iscrizione.]]></it>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<it><![CDATA[Puoi eliminare un’iscrizione solo se non ha più utenti iscritti. Rimuovi tutti gli utenti prima di eliminarla.]]></it>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<it><![CDATA[Ogni utente iscritto deve essere associato a un utente QUIQQER.]]></it>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<it><![CDATA[Ogni utente iscritto deve essere associato a un’iscrizione.]]></it>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<it><![CDATA[L’utente <b>[userName]</b> (#[userId]) fa già parte di questa iscrizione.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<it><![CDATA[Questa iscrizione è già stata disdetta.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<it><![CDATA[La procedura di disdetta di questa iscrizione non è ancora stata avviata.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<it><![CDATA[L’hash di verifica della disdetta di questa iscrizione non è valido.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<it><![CDATA[#[id] - Le date di inizio o fine hanno un formato errato.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<it><![CDATA[#[id] - L’inizio non può essere successivo alla fine.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<it><![CDATA[Non è possibile inviare e-mail all’utente iscritto perché non ha un indirizzo e-mail registrato.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<it><![CDATA[Solo l’utente iscritto può disdire la propria iscrizione.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<it><![CDATA[Non è possibile ritirare la disdetta di questa iscrizione.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<it><![CDATA[Non puoi disdire questa iscrizione perché al tuo account non è associato un indirizzo e-mail valido. Contatta un amministratore.]]></it>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<it><![CDATA[Non puoi ritirare la disdetta della tua iscrizione perché al tuo account non è associato un indirizzo e-mail valido. Contatta un amministratore.]]></it>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<it><![CDATA[Ti sei iscritto il [addedDate]. Se non disdici entro il [cancelUntilDate], la tua iscrizione verrà rinnovata automaticamente il [cycleEndDate] fino al [nextCycleEndDate].]]></it>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<it><![CDATA[Ti sei iscritto il [addedDate]. Se non disdici, la tua iscrizione verrà rinnovata automaticamente il [cycleEndDate] fino al [nextCycleEndDate].]]></it>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<it><![CDATA[Ti sei iscritto il [addedDate] e puoi disdire in qualsiasi momento.]]></it>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<it><![CDATA[Il termine per disdire per il periodo attuale (dal [cycleBeginDate] al [cycleEndDate]) è scaduto il [cancelUntilDate]. La tua iscrizione verrà quindi rinnovata automaticamente il [cycleEndDate] fino al [nextCycleEndDate].]]></it>
+            </locale>
+            <locale name="verification.cancel.success">
+<it><![CDATA[La disdetta della tua iscrizione è stata confermata. Riceverai una conferma in un’e-mail separata.]]></it>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<it><![CDATA[Si è verificato un errore durante la disdetta della tua iscrizione. Riavvia la procedura o contatta un amministratore.]]></it>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<it><![CDATA[Il link per confermare la disdetta è scaduto. Riavvia la procedura di disdetta.]]></it>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<it><![CDATA[L’iscrizione è già stata disdetta.]]></it>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<it><![CDATA[La disdetta della tua iscrizione «[membershipTitle]» è stata ritirata. L’iscrizione continuerà a rinnovarsi automaticamente il [endDate].]]></it>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<it><![CDATA[La disdetta della tua iscrizione «[membershipTitle]» è stata ritirata. L’iscrizione scadrà automaticamente il [endDate].]]></it>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<it><![CDATA[Si è verificato un errore durante il ritiro della disdetta. Riavvia la procedura o contatta un amministratore.]]></it>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<it><![CDATA[Il link per confermare il ritiro della disdetta è scaduto. Riavvia la procedura.]]></it>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<it><![CDATA[La disdetta dell’iscrizione è già stata ritirata.]]></it>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<it><![CDATA[La disdetta dell’iscrizione è stata ritirata automaticamente perché l’utente non l’ha confermata.]]></it>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php,js">
+            <locale name="permission.quiqqer.memberships._header">
+<it><![CDATA[Iscrizioni]]></it>
+            </locale>
+            <locale name="permission.quiqqer.memberships.mcp">
+<it><![CDATA[Può usare le iscrizioni tramite MCP]]></it>
+            </locale>
+            <locale name="permission.quiqqer.memberships.create">
+<it><![CDATA[Può creare nuove iscrizioni]]></it>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit">
+<it><![CDATA[Può modificare le iscrizioni (solo i dati, non gli utenti iscritti)]]></it>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit_users">
+<it><![CDATA[Può gestire gli utenti iscritti (aggiungere, modificare ed eliminare)]]></it>
+            </locale>
+            <locale name="permission.quiqqer.memberships.delete">
+<it><![CDATA[Può eliminare le iscrizioni]]></it>
+            </locale>
+            <locale name="permission.quiqqer.memberships.force_edit">
+<it><![CDATA[Può sbloccare e modificare pannelli di iscrizione che un altro utente sta modificando]]></it>
+            </locale>
+            <locale name="settings.menu.title">
+<it><![CDATA[Iscrizioni]]></it>
+            </locale>
+            <locale name="settings.category.title">
+<it><![CDATA[Impostazioni]]></it>
+            </locale>
+            <locale name="settings.membershipusers.title">
+<it><![CDATA[Iscrizioni]]></it>
+            </locale>
+            <locale name="settings.extendMode.title">
+<it><![CDATA[Rinnovo delle iscrizioni per gli utenti già iscritti]]></it>
+            </locale>
+            <locale name="settings.extendMode.description">
+<it><![CDATA[Determina come viene prolungata la durata di un’iscrizione quando viene aggiunto un utente che è già iscritto e attivo.]]></it>
+            </locale>
+            <locale name="settings.extendMode.option.reset">
+<it><![CDATA[Reimposta l’inizio e la fine come se l’utente si fosse appena iscritto]]></it>
+            </locale>
+            <locale name="settings.extendMode.option.prolong">
+<it><![CDATA[Prolunga la scadenza della durata dell’iscrizione]]></it>
+            </locale>
+            <locale name="settings.durationMode.title">
+<it><![CDATA[Precisione della durata delle iscrizioni]]></it>
+            </locale>
+            <locale name="settings.durationMode.description">
+<it><![CDATA[Determina la precisione del calcolo della durata delle iscrizioni. Con il calcolo <b>Esatto</b> sono disponibili anche <b>minuti</b> e <b>ore</b>.]]></it>
+            </locale>
+            <locale name="settings.durationMode.option.day">
+<it><![CDATA[Per giorni (la durata viene arrotondata al giorno intero successivo)]]></it>
+            </locale>
+            <locale name="settings.durationMode.option.exact">
+<it><![CDATA[Esatto (la durata viene calcolata al secondo)]]></it>
+            </locale>
+            <locale name="settings.cancelDuration.title">
+<it><![CDATA[Validità del link di conferma della disdetta]]></it>
+            </locale>
+            <locale name="settings.cancelDuration.description" html="true">
+<it><![CDATA[Determina per quanto tempo resta valido il link per confermare la disdetta di un’iscrizione. Valore in <b>minuti</b>.]]></it>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.title">
+<it><![CDATA[E-mail al rinnovo automatico]]></it>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.description">
+<it><![CDATA[Invia un’e-mail all’utente quando l’iscrizione viene rinnovata automaticamente]]></it>
+            </locale>
+            <locale name="settings.sendManualExtendMail.title">
+<it><![CDATA[E-mail al rinnovo manuale]]></it>
+            </locale>
+            <locale name="settings.sendManualExtendMail.description">
+<it><![CDATA[Invia un’e-mail all’utente quando l’iscrizione viene prolungata manualmente. Per prolungamento manuale si intende la modifica della data di fine da parte di un amministratore o l’aggiunta di un utente a un’iscrizione di cui fa già parte.]]></it>
+            </locale>
+            <locale name="settings.linkWithContracts.title">
+<it><![CDATA[Collega ai contratti]]></it>
+            </locale>
+            <locale name="settings.linkWithContracts.description" html="true">
+<it><![CDATA[Le iscrizioni create dallo stesso ordine di un contratto vengono collegate a quel contratto. La disdetta dell’iscrizione può comportare anche quella del contratto, in base alle impostazioni del modulo contratti. Allo stesso modo, la disdetta di un contratto comporta quella dell’iscrizione collegata dell’utente. Richiede l’installazione di <b>quiqqer/contracts</b>.]]></it>
+            </locale>
+            <locale name="settings.cancelReminderDays.title">
+<it><![CDATA[Promemoria di conferma della disdetta dopo X giorni]]></it>
+            </locale>
+            <locale name="settings.cancelReminderDays.description" html="true">
+<it><![CDATA[Numero di <b>giorni</b> dopo i quali gli utenti iscritti ricevono un’e-mail che ricorda le conferme di disdetta in sospeso. Dopo la scadenza del link, la disdetta resta in attesa di conferma.<br/><br/>Il valore <b>0</b> indica che <b>non</b> viene inviato alcun promemoria.]]></it>
+            </locale>
+            <locale name="settings.dateformat.title">
+<it><![CDATA[Formato della data]]></it>
+            </locale>
+            <locale name="settings.dateFormatShort.title">
+<it><![CDATA[Formato della data (breve)]]></it>
+            </locale>
+            <locale name="settings.dateFormatShort.description" html="true">
+<it><![CDATA[Formato breve usato nei messaggi all’utente quando <b>Precisione della durata delle iscrizioni</b> è impostata su <b>Per giorni</b>.<br><br>Consulta i segnaposto disponibili su <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></it>
+            </locale>
+            <locale name="settings.dateFormatLong.title">
+<it><![CDATA[Formato della data (esteso)]]></it>
+            </locale>
+            <locale name="settings.dateFormatLong.description" html="true">
+<it><![CDATA[Formato esteso usato nei messaggi all’utente quando <b>Precisione della durata delle iscrizioni</b> è impostata su <b>Esatto</b>.<br><br>Consulta i segnaposto disponibili su <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></it>
+            </locale>
+            <locale name="settings.products.title">
+<it><![CDATA[Prodotti]]></it>
+            </locale>
+            <locale name="settings.categoryId.title">
+<it><![CDATA[Categoria dei prodotti per le iscrizioni]]></it>
+            </locale>
+            <locale name="settings.categoryId.description" html="true">
+<it><![CDATA[Categoria predefinita di tutti i prodotti creati automaticamente dalle iscrizioni.]]></it>
+            </locale>
+            <locale name="settings.viewDataMode.title">
+<it><![CDATA[Origine delle informazioni mostrate all’utente]]></it>
+            </locale>
+            <locale name="settings.viewDataMode.description" html="true">
+<it><![CDATA[Determina l’origine del <b>titolo</b>, della <b>breve descrizione</b> e, se prevista, della <b>descrizione dettagliata</b> mostrati all’utente iscritto nell’area pubblica del sito.]]></it>
+            </locale>
+            <locale name="settings.viewDataMode.option.membership">
+<it><![CDATA[Iscrizione]]></it>
+            </locale>
+            <locale name="settings.viewDataMode.option.product">
+<it><![CDATA[Prodotto (se collegato; richiede quiqqer/products)]]></it>
+            </locale>
+            <locale name="settings.defaultMembershipId.title">
+<it><![CDATA[Iscrizione predefinita]]></it>
+            </locale>
+            <locale name="settings.defaultMembershipId.description">
+<it><![CDATA[Iscrizione a cui vengono aggiunti automaticamente tutti gli utenti del sistema. Gli utenti non possono disdirla.]]></it>
+            </locale>
+            <locale name="settings.membershipFieldId.title">
+<it><![CDATA[Campo prodotto per l’iscrizione]]></it>
+            </locale>
+            <locale name="settings.membershipFieldId.description">
+<it><![CDATA[Definisce il campo prodotto usato per associare un’iscrizione a un prodotto.]]></it>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

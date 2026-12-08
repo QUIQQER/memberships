@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="templates.mail.startcancel.subject">
+<en><![CDATA[Please confirm your cancellation]]></en>
+            </locale>
+            <locale name="templates.mail.startcancel.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>The termination of your membership <b>[membershipTitle]</b> on <b>[endDate]</b> was applied for. To confirm this termination please visit the following link:<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>Please note that your cancellation will not be considered received and effective until it has been confirmed via the above link.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.confirmcancel.subject">
+<en><![CDATA[Confirmation of termination of your membership]]></en>
+            </locale>
+            <locale name="templates.mail.confirmcancel.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>We hereby confirm the termination of your membership <b>[membershipTitle]</b> as of <b>[endDate]</b>. Until that time, you can continue to take advantage of all the benefits of your membership.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.expired.subject" html="true">
+<en><![CDATA[Expiration of your membership]]></en>
+            </locale>
+            <locale name="templates.mail.expired.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>Your membership <b>[membershipTitle]</b> expired automatically on <b>[endDate]</b>.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.cancelled.subject">
+<en><![CDATA[Your membership has ended]]></en>
+            </locale>
+            <locale name="templates.mail.cancelled.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>Your membership <b>[membershipTitle]</b> ended on <b>[endDate]</b>.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.autoextend.subject" html="true">
+<en><![CDATA[Automatic extension of your membership]]></en>
+            </locale>
+            <locale name="templates.mail.autoextend.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>Your membership <b>[membershipTitle]</b> has been extended automatically until <b>[endDate]</b>.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.manualextend.subject" html="true">
+<en><![CDATA[Extension of your membership]]></en>
+            </locale>
+            <locale name="templates.mail.manualextend.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>Your membership <b>[membershipTitle]</b> has been extended until <b>[endDate]</b>.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.startabortcancel.subject" html="true">
+<en><![CDATA[Withdrawal of your membership termination]]></en>
+            </locale>
+            <locale name="templates.mail.startabortcancel.body" html="true">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>You requested withdrawal of the cancellation of your membership <b>[membershipTitle]</b> dated <b>[cancelDate]</b>. To confirm this withdrawal, please visit the following link:<br><br><a href="[abortCancelUrl]">[abortCancelUrl]</a><br/><br/>Please note that your cancellation will not be considered withdrawn until this process has been confirmed via the above link.</p>]]></en>
+            </locale>
+            <locale name="templates.mail.confirmcancel_reminder.subject">
+<en><![CDATA[Termination of your membership - Confirmation pending]]></en>
+            </locale>
+            <locale name="templates.mail.confirmcancel_reminder.body">
+<en><![CDATA[<h1>Hello [name]!</h1>
+            <p>At <b>[cancelDate]</b> the cancellation of your membership <b>[membershipTitle]</b> was requested. We did not receive a confirmation of this cancellation yet.</p>
+<p>To confirm the cancellation please visit the following link:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p>
+<p>If you want to keep your membership, you can ignore this email. Your cancellation will remain unconfirmed.</p>
+]]></en>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="templates.mail.startcancel.subject">
+<nl><![CDATA[Bevestig uw opzegging]]></nl>
+            </locale>
+            <locale name="templates.mail.startcancel.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>De opzegging van uw lidmaatschap <b>[membershipTitle]</b> per <b>[endDate]</b> is aangevraagd. Open de volgende link om de opzegging te bevestigen:<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>Uw opzegging geldt pas als ontvangen en verwerkt nadat u deze via de bovenstaande link hebt bevestigd.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.confirmcancel.subject">
+<nl><![CDATA[Bevestiging van de opzegging van uw lidmaatschap]]></nl>
+            </locale>
+            <locale name="templates.mail.confirmcancel.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>Wij bevestigen de opzegging van uw lidmaatschap <b>[membershipTitle]</b> per <b>[endDate]</b>. Tot die datum kunt u alle voordelen van uw lidmaatschap blijven gebruiken.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.expired.subject" html="true">
+<nl><![CDATA[Uw lidmaatschap is verlopen]]></nl>
+            </locale>
+            <locale name="templates.mail.expired.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>Uw lidmaatschap <b>[membershipTitle]</b> is op <b>[endDate]</b> automatisch verlopen.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.cancelled.subject">
+<nl><![CDATA[Uw lidmaatschap is beëindigd]]></nl>
+            </locale>
+            <locale name="templates.mail.cancelled.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>Uw lidmaatschap <b>[membershipTitle]</b> eindigde op <b>[endDate]</b>.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.autoextend.subject" html="true">
+<nl><![CDATA[Automatische verlenging van uw lidmaatschap]]></nl>
+            </locale>
+            <locale name="templates.mail.autoextend.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>Uw lidmaatschap <b>[membershipTitle]</b> is automatisch verlengd tot <b>[endDate]</b>.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.manualextend.subject" html="true">
+<nl><![CDATA[Verlenging van uw lidmaatschap]]></nl>
+            </locale>
+            <locale name="templates.mail.manualextend.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>Uw lidmaatschap <b>[membershipTitle]</b> is verlengd tot <b>[endDate]</b>.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.startabortcancel.subject" html="true">
+<nl><![CDATA[Intrekking van de opzegging van uw lidmaatschap]]></nl>
+            </locale>
+            <locale name="templates.mail.startabortcancel.body" html="true">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>U hebt gevraagd om de opzegging van uw lidmaatschap <b>[membershipTitle]</b> van <b>[cancelDate]</b> in te trekken. Open de volgende link om de intrekking te bevestigen:<br><br><a href="[abortCancelUrl]">[abortCancelUrl]</a><br/><br/>De opzegging is ingetrokken zodra u dit via de bovenstaande link hebt bevestigd.</p>]]></nl>
+            </locale>
+            <locale name="templates.mail.confirmcancel_reminder.subject">
+<nl><![CDATA[Herinnering om uw opzegging te bevestigen]]></nl>
+            </locale>
+            <locale name="templates.mail.confirmcancel_reminder.body">
+<nl><![CDATA[<h1>Hallo [name]!</h1><p>Op <b>[cancelDate]</b> is de opzegging van uw lidmaatschap <b>[membershipTitle]</b> aangevraagd. We hebben nog geen bevestiging ontvangen.</p><p>Open de volgende link om uw opzegging te bevestigen:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Wilt u uw lidmaatschap behouden? Dan kunt u deze e-mail negeren. De opzegging blijft onbevestigd.</p>]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

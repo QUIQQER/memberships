@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php,js">
+            <locale name="package.title">
+<nl><![CDATA[QUIQQER – Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="package.description">
+<nl><![CDATA[Maak en beheer lidmaatschappen voor uw gebruikers. Met lidmaatschappen kunt u gebruikers voor een bepaalde periode rechten in het systeem geven. In combinatie met QUIQQER ERP kunt u lidmaatschappen automatisch aan producten koppelen en ze te koop aanbieden.]]></nl>
+            </locale>
+            <locale name="menu.extras.memberships.title">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="cron.checkMembershipUsers.title">
+<nl><![CDATA[Lidmaatschappen controleren en verlengen]]></nl>
+            </locale>
+            <locale name="cron.checkMembershipUsers.description">
+<nl><![CDATA[Controleert per lidmaatschap of het moet worden verlengd of beëindigd.]]></nl>
+            </locale>
+            <locale name="profile.category.memberships.title">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="profile.mymemberships.title">
+<nl><![CDATA[Mijn lidmaatschappen]]></nl>
+            </locale>
+            <locale name="products.field.membership">
+<nl><![CDATA[Lidmaatschap]]></nl>
+            </locale>
+            <locale name="products.field.membershipflag">
+<nl><![CDATA[Is een lidmaatschapsproduct]]></nl>
+            </locale>
+            <locale name="products.category.title">
+<nl><![CDATA[Lidmaatschappen]]></nl>
+            </locale>
+            <locale name="products.category.description">
+<nl><![CDATA[Productcategorie voor lidmaatschapsproducten]]></nl>
+            </locale>
+        </groups>
+
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.inputduration.period.infinite">
+<nl><![CDATA[Onbeperkt]]></nl>
+            </locale>
+            <locale name="controls.inputduration.period.minute">
+<nl><![CDATA[minuut/minuten]]></nl>
+            </locale>
+            <locale name="controls.inputduration.period.hour">
+<nl><![CDATA[uur/uren]]></nl>
+            </locale>
+            <locale name="controls.inputduration.period.day">
+<nl><![CDATA[dag/dagen]]></nl>
+            </locale>
+            <locale name="controls.inputduration.period.week">
+<nl><![CDATA[week/weken]]></nl>
+            </locale>
+            <locale name="controls.inputduration.period.month">
+<nl><![CDATA[maand/maanden]]></nl>
+            </locale>
+            <locale name="controls.inputduration.period.year">
+<nl><![CDATA[jaar/jaren]]></nl>
+            </locale>
+        </groups>
+
+        <groups name="quiqqer/products" datatype="php,js">
+            <locale name="fieldtype.memberships.membership" html="true">
+<nl><![CDATA[Lidmaatschap]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -399,15 +399,15 @@ class MembershipUser extends Child
         $this->update();
 
         // send cancellation mail
-        $User = $this->getUserOrThrow();
+        $Locale = $this->getUserOrThrow()->getLocale();
 
         $this->sendMail(
-            QUI::getLocale()->get('quiqqer/memberships', 'templates.mail.startcancel.subject'),
+            $Locale->get('quiqqer/memberships', 'templates.mail.startcancel.subject'),
             dirname(__FILE__, 5) . '/templates/mail_startcancel.html',
             [
                 'cancelDate' => $cancelDate,
                 'cancelUrl' => $cancelUrl,
-                'cancelEndDate' => $User->getLocale()->formatDate($CancelEndDate->getTimestamp())
+                'cancelEndDate' => $Locale->formatDate($CancelEndDate->getTimestamp())
             ]
         );
     }
@@ -614,7 +614,16 @@ class MembershipUser extends Child
                 'templates.mail.confirmcancel.subject'
             );
 
-            $this->sendMail($subject, dirname(__FILE__, 5) . '/templates/mail_confirmcancel.html');
+            $cancelEndDate = $this->getAttribute('cancelEndDate');
+            $formattedEndDate = is_string($cancelEndDate) ? $this->formatDate($cancelEndDate) : false;
+
+            $this->sendMail(
+                $subject,
+                dirname(__FILE__, 5) . '/templates/mail_confirmcancel.html',
+                [
+                    'cancelEndDate' => $formattedEndDate ?: null
+                ]
+            );
         } catch (\Exception $Exception) {
             QUI\System\Log::writeException($Exception);
         }
@@ -675,9 +684,23 @@ class MembershipUser extends Child
     {
         $this->archive(MembershipUsersHandler::ARCHIVE_REASON_CANCELLED);
 
-        // send expired mail
-        $subject = $this->getUserOrThrow()->getLocale()->get('quiqqer/memberships', 'templates.mail.expired.subject');
-        $this->sendMail($subject, dirname(__FILE__, 5) . '/templates/mail_cancelled.html');
+        $subject = $this->getUserOrThrow()->getLocale()->get(
+            'quiqqer/memberships',
+            'templates.mail.cancelled.subject'
+        );
+        $cancelStatus = (int)$this->getAttribute('cancelStatus');
+        $cancelEndDate = $cancelStatus === MembershipUsersHandler::CANCEL_STATUS_CANCELLED_BY_SYSTEM
+            ? $this->getAttribute('endDate')
+            : $this->getAttribute('cancelEndDate');
+        $formattedEndDate = is_string($cancelEndDate) ? $this->formatDate($cancelEndDate) : false;
+
+        $this->sendMail(
+            $subject,
+            dirname(__FILE__, 5) . '/templates/mail_cancelled.html',
+            [
+                'cancelEndDate' => $formattedEndDate ?: null
+            ]
+        );
 
         QUI::getEvents()->fireEvent('quiqqerMembershipsCancelled', [$this]);
     }

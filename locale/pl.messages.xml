@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<pl><![CDATA[Wysłano e-mail z przypomnieniem o niepotwierdzonej rezygnacji.]]></pl>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<pl><![CDATA[Nie można usunąć tego pola produktu, ponieważ jest wymagane przez zainstalowany pakiet „quiqqer/memberships”.]]></pl>
+            </locale>
+            <locale name="exception.handler.no.title">
+<pl><![CDATA[Członkostwo musi mieć tytuł.]]></pl>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<pl><![CDATA[Członkostwo musi mieć co najmniej jedną przypisaną grupę.]]></pl>
+            </locale>
+            <locale name="message.ajax.general.error">
+<pl><![CDATA[Podczas przetwarzania żądania wystąpił nieoczekiwany błąd. Skontaktuj się z administratorem.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<pl><![CDATA[Nie udało się utworzyć członkostwa:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<pl><![CDATA[Członkostwo <b>[title]</b> zostało utworzone.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<pl><![CDATA[Nie udało się usunąć wszystkich członkostw:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<pl><![CDATA[Członkostwa zostały usunięte.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<pl><![CDATA[Nie udało się zaktualizować członkostwa:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<pl><![CDATA[Członkostwo <b>[title]</b> (#[id]) zostało zaktualizowane.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<pl><![CDATA[Użytkownicy zostali dodani do członkostwa <b>[membershipTitle]</b> (#[membershipId]).]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<pl><![CDATA[Nie udało się dodać użytkownika do członkostwa:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<pl><![CDATA[Nie udało się usunąć użytkowników z członkostwa:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<pl><![CDATA[Użytkownicy zostali usunięci z członkostwa.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<pl><![CDATA[Nie udało się zaktualizować członka:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<pl><![CDATA[Członek <b>[membershipUserName]</b> (#[membershipUserId]) został zaktualizowany.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<pl><![CDATA[Nie udało się wysłać e-maila o rezygnacji:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<pl><![CDATA[E-mail o rezygnacji został wysłany do członka <b>[membershipUserName]</b> (#[membershipUserId]).]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<pl><![CDATA[Zaloguj się, aby zrezygnować z członkostwa.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<pl><![CDATA[Nie udało się zrezygnować z członkostwa:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<pl><![CDATA[Złożono rezygnację z Twojego członkostwa. <b>Otrzymasz e-mail z instrukcjami jej potwierdzenia.</b>]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<pl><![CDATA[Zaloguj się, aby wycofać rezygnację z członkostwa.]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<pl><![CDATA[Nie udało się wycofać rezygnacji z członkostwa:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<pl><![CDATA[Złożono wniosek o wycofanie rezygnacji z członkostwa. <b>Otrzymasz e-mail z instrukcjami potwierdzenia tego działania.</b>]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<pl><![CDATA[Nie udało się utworzyć produktu:<br><br>[error]]]></pl>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<pl><![CDATA[Produkt został utworzony.]]></pl>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<pl><![CDATA[Nie można edytować członkostwa, gdy jest zablokowane przez innego użytkownika.]]></pl>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<pl><![CDATA[Okres trwania członkostwa musi wynosić co najmniej 1.]]></pl>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<pl><![CDATA[Użytkownik o ID #[userId] nie należy do tego członkostwa.]]></pl>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<pl><![CDATA[Członkostwo można usunąć tylko wtedy, gdy nie ma już członków. Usuń wszystkich członków przed usunięciem członkostwa.]]></pl>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<pl><![CDATA[Każdy członek musi być powiązany z użytkownikiem QUIQQER.]]></pl>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<pl><![CDATA[Każdy członek musi być przypisany do członkostwa.]]></pl>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<pl><![CDATA[Użytkownik <b>[userName]</b> (#[userId]) już należy do tego członkostwa.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<pl><![CDATA[To członkostwo zostało już wypowiedziane.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<pl><![CDATA[Proces rezygnacji z tego członkostwa nie został jeszcze rozpoczęty.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<pl><![CDATA[Hash weryfikacyjny rezygnacji z tego członkostwa jest nieprawidłowy.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<pl><![CDATA[#[id] - Daty rozpoczęcia lub zakończenia mają nieprawidłowy format.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<pl><![CDATA[#[id] - Początek nie może przypadać po końcu.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<pl><![CDATA[Nie można wysyłać e-maili do członka, ponieważ nie ma zapisanego adresu e-mail.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<pl><![CDATA[Tylko sam członek może zrezygnować ze swojego członkostwa.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<pl><![CDATA[Nie można wycofać rezygnacji z tego członkostwa.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<pl><![CDATA[Nie możesz zrezygnować z tego członkostwa, ponieważ z Twoim kontem nie jest powiązany prawidłowy adres e-mail. Skontaktuj się z administratorem.]]></pl>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<pl><![CDATA[Nie możesz wycofać rezygnacji z członkostwa, ponieważ z Twoim kontem nie jest powiązany prawidłowy adres e-mail. Skontaktuj się z administratorem.]]></pl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<pl><![CDATA[Twoje członkostwo rozpoczęło się dnia [addedDate]. Jeśli nie zrezygnujesz do [cancelUntilDate], zostanie ono automatycznie przedłużone dnia [cycleEndDate] do [nextCycleEndDate].]]></pl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<pl><![CDATA[Twoje członkostwo rozpoczęło się dnia [addedDate]. Jeśli z niego nie zrezygnujesz, zostanie automatycznie przedłużone dnia [cycleEndDate] do [nextCycleEndDate].]]></pl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<pl><![CDATA[Twoje członkostwo rozpoczęło się dnia [addedDate] i możesz z niego zrezygnować w dowolnym momencie.]]></pl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<pl><![CDATA[Termin rezygnacji dla bieżącego okresu (od [cycleBeginDate] do [cycleEndDate]) upłynął dnia [cancelUntilDate]. Twoje członkostwo zostanie więc automatycznie przedłużone dnia [cycleEndDate] do [nextCycleEndDate].]]></pl>
+            </locale>
+            <locale name="verification.cancel.success">
+<pl><![CDATA[Rezygnacja z Twojego członkostwa została potwierdzona. Potwierdzenie otrzymasz w osobnym e-mailu.]]></pl>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<pl><![CDATA[Wystąpił błąd podczas rezygnacji z członkostwa. Rozpocznij proces rezygnacji ponownie lub skontaktuj się z administratorem.]]></pl>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<pl><![CDATA[Link potwierdzający rezygnację wygasł. Rozpocznij proces rezygnacji ponownie.]]></pl>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<pl><![CDATA[Członkostwo zostało już wypowiedziane.]]></pl>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<pl><![CDATA[Rezygnacja z Twojego członkostwa „[membershipTitle]” została wycofana. Członkostwo zostanie automatycznie przedłużone dnia [endDate].]]></pl>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<pl><![CDATA[Rezygnacja z Twojego członkostwa „[membershipTitle]” została wycofana. Członkostwo wygaśnie automatycznie dnia [endDate].]]></pl>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<pl><![CDATA[Wystąpił błąd podczas wycofywania rezygnacji. Rozpocznij proces ponownie lub skontaktuj się z administratorem.]]></pl>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<pl><![CDATA[Link potwierdzający wycofanie rezygnacji wygasł. Rozpocznij proces ponownie.]]></pl>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<pl><![CDATA[Rezygnacja z członkostwa została już wycofana.]]></pl>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<pl><![CDATA[Rezygnacja z członkostwa została automatycznie wycofana, ponieważ użytkownik jej nie potwierdził.]]></pl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

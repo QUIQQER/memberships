@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<en><![CDATA[Email sent to remind of pending cancellation confirmation.]]></en>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<en><![CDATA[This product field cannot be deleted since it is required by the installed package "quiqqer/memberships".]]></en>
+            </locale>
+            <locale name="exception.handler.no.title">
+<en><![CDATA[A membership must have a title.]]></en>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<en><![CDATA[A membership must have at least one assigned group.]]></en>
+            </locale>
+            <locale name="message.ajax.general.error">
+<en><![CDATA[An unexpected error occurred while processing your request. Please contact an administrator.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<en><![CDATA[The membership could not be created:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<en><![CDATA[The membership <b>[title]</b> has been created successfully.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<en><![CDATA[Not all memberships could be deleted:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<en><![CDATA[The membership(s) has/have been deleted successfully.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<en><![CDATA[The membership could not be updated:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<en><![CDATA[The membership <b>[title]</b> (#[id]) has been updated successfully.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<en><![CDATA[The users have been successfully added to the membership <b>[membershipTitle]</b> (#[membershipId]).]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<en><![CDATA[The user could not be added to the membership:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<en><![CDATA[The users could not be removed from the membership:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<en><![CDATA[The users have been removed successfully from the membership.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<en><![CDATA[The membership user could not be updated:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<en><![CDATA[The membership user <b>[membershipUserName]</b> (#[membershipUserId]) was successfully updated.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<en><![CDATA[The termination mail could not be sent:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<en><![CDATA[The termination mail to user <b>[membershipUserName]</b> (#[membershipUserId]) was successfully sent.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<en><![CDATA[Please log in to cancel your membership.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<en><![CDATA[The membership could not be cancelled:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<en><![CDATA[The cancellation of your membership has been successfully applied for. <b>You will receive an e-mail with further instructions to confirm the cancellation!</b>]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<en><![CDATA[Please log in to abort the cancellation of your membership.]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<en><![CDATA[The cancellation of the membership could not be withdrawn:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<en><![CDATA[Withdrawal of your membership cancellation has been requested successfully. <b>You will receive an e-mail with further instructions to confirm this process!</b>]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<en><![CDATA[The product could not be created:<br><br>[error]]]></en>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<en><![CDATA[The product has been created successfully.]]></en>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<en><![CDATA[A membership can not be edited if it is currently locked by another user.]]></en>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<en><![CDATA[The duration of a membership must be at least 1.]]></en>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<en><![CDATA[The user with ID #[userId] is not in this membership.]]></en>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<en><![CDATA[A membership can only be deleted if it does not contain any members. Please remove all members from this membership before deleting it.]]></en>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<en><![CDATA[A membership user must be assigned to a QUIQQER user.]]></en>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<en><![CDATA[A membership user must be assigned to a membership.]]></en>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<en><![CDATA[The user <b>[userName]</b> (#[userId]) is already in this membership.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<en><![CDATA[This membership has already been cancelled.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<en><![CDATA[The cancellation process for this membership has not been initiated yet.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<en><![CDATA[The cancel check hash for this membership cancellation is wrong.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<en><![CDATA[#[id] - The dates for the start or end time are in an incorrect format.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<en><![CDATA[#[id] - The start time must not be after the end time.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<en><![CDATA[No e-mails can be sent to the membership user, since he does not have a registered e-mail address.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<en><![CDATA[A membership can only be cancelled by the membership user himself.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<en><![CDATA[The cancellation of this membership cannot be revoked.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<en><![CDATA[You cannot cancel this membership because there is no valid email address associated with your account. Please contact an administrator.]]></en>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<en><![CDATA[You cannot withdraw the cancellation of this membership because there is no valid email address associated with your account. Please contact an administrator.]]></en>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<en><![CDATA[You subscribed to your membership at [addedDate]. If you do not cancel until [cancelUntilDate] it will automatically be extended at [cycleEndDate] to [nextCycleEndDate].]]></en>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<en><![CDATA[You subscribed to your membership at [addedDate]. If you do not cancel the membership, it will automatically be extended at [cycleEndDate] to [nextCycleEndDate].]]></en>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<en><![CDATA[You subscribed to your membership at [addedDate] and can cancel it at any time.]]></en>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<en><![CDATA[The period of notice for the current membership period ([cycleBeginDate] to [cycleEndDate]) expired at [cancelUntilDate]. Thus your membership will be automatically extended to [nextCycleEndDate] at [cycleEndDate].]]></en>
+            </locale>
+            <locale name="verification.cancel.success">
+<en><![CDATA[The termination of your membership has been successful! You will receive a separate e-mail with confirmation of your termination.]]></en>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<en><![CDATA[There was an error while canceling your membership. Please restart the termination process or contact an administrator.]]></en>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<en><![CDATA[The validity of your termination link has unfortunately expired. Please restart the termination process.]]></en>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<en><![CDATA[The membership has already been cancelled.]]></en>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<en><![CDATA[The termination of your membership "[membershipTitle]" has been withdrawn successfully! Your membership will automatically extend at [endDate].]]></en>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<en><![CDATA[The termination of your membership "[membershipTitle]" has been withdrawn successfully. It automatically expires at [endDate].]]></en>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<en><![CDATA[There was an error while withdrawing the termination of your membership. Please restart the process or contact an administrator.]]></en>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<en><![CDATA[The validity of your termination withdrawal link has unfortunately expired. Please restart the process.]]></en>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<en><![CDATA[The membership cancellation has already been withdrawn.]]></en>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<en><![CDATA[Cancellation of membership automatically withdrawn, as the cancellation was not confirmed by the user.]]></en>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

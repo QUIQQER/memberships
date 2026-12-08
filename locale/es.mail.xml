@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="templates.mail.startcancel.subject">
+<es><![CDATA[Confirma la baja de tu membresía]]></es>
+            </locale>
+            <locale name="templates.mail.startcancel.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Se ha solicitado la baja de tu membresía <b>[membershipTitle]</b> con fecha de fin <b>[endDate]</b>. Para confirmar la baja, abre el siguiente enlace:<br><br><a href="[cancelUrl]">[cancelUrl]</a><br/><br/>La solicitud de baja solo se considerará recibida y válida una vez que la hayas confirmado mediante el enlace anterior.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.confirmcancel.subject">
+<es><![CDATA[Confirmación de la baja de tu membresía]]></es>
+            </locale>
+            <locale name="templates.mail.confirmcancel.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Confirmamos la baja de tu membresía <b>[membershipTitle]</b> con fecha de fin <b>[endDate]</b>. Hasta entonces podrás seguir disfrutando de todas sus ventajas.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.expired.subject" html="true">
+<es><![CDATA[Fin de tu membresía]]></es>
+            </locale>
+            <locale name="templates.mail.expired.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> finalizó automáticamente el <b>[endDate]</b>.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.cancelled.subject">
+<es><![CDATA[Tu membresía ha finalizado]]></es>
+            </locale>
+            <locale name="templates.mail.cancelled.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> finalizó el <b>[endDate]</b>.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.autoextend.subject" html="true">
+<es><![CDATA[Renovación automática de tu membresía]]></es>
+            </locale>
+            <locale name="templates.mail.autoextend.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> se ha renovado automáticamente hasta el <b>[endDate]</b>.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.manualextend.subject" html="true">
+<es><![CDATA[Ampliación de tu membresía]]></es>
+            </locale>
+            <locale name="templates.mail.manualextend.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Tu membresía <b>[membershipTitle]</b> se ha ampliado hasta el <b>[endDate]</b>.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.startabortcancel.subject" html="true">
+<es><![CDATA[Retirada de la baja de tu membresía]]></es>
+            </locale>
+            <locale name="templates.mail.startabortcancel.body" html="true">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>Has solicitado retirar la baja de tu membresía <b>[membershipTitle]</b> presentada el <b>[cancelDate]</b>. Para confirmar la retirada, abre el siguiente enlace:<br><br><a href="[abortCancelUrl]">[abortCancelUrl]</a><br/><br/>La baja solo se considerará retirada una vez que confirmes este proceso mediante el enlace anterior.</p>]]></es>
+            </locale>
+            <locale name="templates.mail.confirmcancel_reminder.subject">
+<es><![CDATA[Baja de tu membresía: confirmación pendiente]]></es>
+            </locale>
+            <locale name="templates.mail.confirmcancel_reminder.body">
+<es><![CDATA[<h1>Hola, [name]:</h1><p>El <b>[cancelDate]</b> se solicitó la baja de tu membresía <b>[membershipTitle]</b>. Aún no hemos recibido la confirmación.</p><p>Para confirmar la baja, abre el siguiente enlace:<br><br><a href="[cancelUrl]">[cancelUrl]</a></p><p>Si quieres conservar tu membresía, puedes ignorar este correo. La baja seguirá sin confirmar.</p>]]></es>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

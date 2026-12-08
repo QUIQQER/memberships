@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php">
+            <locale name="history.MembershipUser.cancel_confirm_reminder_sent">
+<nl><![CDATA[Herinnering verstuurd voor een onbevestigde opzegging.]]></nl>
+            </locale>
+            <locale name="exception.Events.onQuiqqerProductsFieldDelete.cannot_delete_field">
+<nl><![CDATA[Dit productveld kan niet worden verwijderd, omdat het geïnstalleerde pakket "quiqqer/memberships" dit veld nodig heeft.]]></nl>
+            </locale>
+            <locale name="exception.handler.no.title">
+<nl><![CDATA[Een lidmaatschap moet een titel hebben.]]></nl>
+            </locale>
+            <locale name="exception.handler.no.groups">
+<nl><![CDATA[Aan een lidmaatschap moet minstens één groep zijn toegewezen.]]></nl>
+            </locale>
+            <locale name="message.ajax.general.error">
+<nl><![CDATA[Er is een onverwachte fout opgetreden bij het verwerken van uw verzoek. Neem contact op met een beheerder.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.create.error" html="true">
+<nl><![CDATA[Het lidmaatschap kon niet worden aangemaakt:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.create.success" html="true">
+<nl><![CDATA[Het lidmaatschap <b>[title]</b> is aangemaakt.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.delete.error" html="true">
+<nl><![CDATA[Sommige lidmaatschappen konden niet worden verwijderd:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.delete.success">
+<nl><![CDATA[De lidmaatschappen zijn verwijderd.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.update.error" html="true">
+<nl><![CDATA[Het lidmaatschap kon niet worden bijgewerkt:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.update.success" html="true">
+<nl><![CDATA[Het lidmaatschap <b>[title]</b> (#[id]) is bijgewerkt.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.success" html="true">
+<nl><![CDATA[De gebruikers zijn toegevoegd aan het lidmaatschap <b>[membershipTitle]</b> (#[membershipId]).]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.create.error" html="true">
+<nl><![CDATA[De gebruiker kon niet aan het lidmaatschap worden toegevoegd:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.error" html="true">
+<nl><![CDATA[De gebruikers konden niet uit het lidmaatschap worden verwijderd:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.delete.success">
+<nl><![CDATA[De gebruikers zijn uit het lidmaatschap verwijderd.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.error" html="true">
+<nl><![CDATA[De lidgegevens konden niet worden bijgewerkt:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.update.success" html="true">
+<nl><![CDATA[De gegevens van lid <b>[membershipUserName]</b> (#[membershipUserId]) zijn bijgewerkt.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.error" html="true">
+<nl><![CDATA[De bevestigingsmail voor de opzegging kon niet worden verstuurd:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.sendCancelMail.success" html="true">
+<nl><![CDATA[De bevestigingsmail voor de opzegging is verstuurd naar gebruiker <b>[membershipUserName]</b> (#[membershipUserId]).]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.login.necessary">
+<nl><![CDATA[Log in om uw lidmaatschap op te zeggen.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.error" html="true">
+<nl><![CDATA[Het lidmaatschap kon niet worden opgezegd:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.startCancel.success" html="true">
+<nl><![CDATA[Uw opzegging is aangevraagd. <b>U krijgt een e-mail met instructies om de opzegging te bevestigen.</b>]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.login.necessary">
+<nl><![CDATA[Log in om de opzegging van uw lidmaatschap in te trekken.]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.error" html="true">
+<nl><![CDATA[De opzegging van het lidmaatschap kon niet worden ingetrokken:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.users.abortCancel.success" html="true">
+<nl><![CDATA[De intrekking van uw opzegging is aangevraagd. <b>U krijgt een e-mail met instructies om de intrekking te bevestigen.</b>]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.error" html="true">
+<nl><![CDATA[Het product kon niet worden aangemaakt:<br><br>[error]]]></nl>
+            </locale>
+            <locale name="message.ajax.memberships.products.createMembershipProducts.success" html="true">
+<nl><![CDATA[Het product is aangemaakt.]]></nl>
+            </locale>
+            <locale name="exception.membership.cannot.update.when.locked">
+<nl><![CDATA[U kunt een lidmaatschap niet bewerken wanneer een andere gebruiker het heeft vergrendeld.]]></nl>
+            </locale>
+            <locale name="exception.membership.update.duration.invalid">
+<nl><![CDATA[De looptijd van een lidmaatschap moet minstens 1 zijn.]]></nl>
+            </locale>
+            <locale name="exception.membership.user.not.found">
+<nl><![CDATA[De gebruiker met ID #[userId] is geen lid van dit lidmaatschap.]]></nl>
+            </locale>
+            <locale name="exception.membership.cannot.delete.with.users.left">
+<nl><![CDATA[U kunt een lidmaatschap alleen verwijderen als het geen leden heeft. Verwijder eerst alle leden uit dit lidmaatschap.]]></nl>
+            </locale>
+            <locale name="exception.users.handler.no.user">
+<nl><![CDATA[Aan elk lid moet een QUIQQER-gebruiker zijn gekoppeld.]]></nl>
+            </locale>
+            <locale name="exception.users.handler.no.membership">
+<nl><![CDATA[Aan elk lid moet een lidmaatschap zijn gekoppeld.]]></nl>
+            </locale>
+            <locale name="exception.users.handler.user.is.already.in.membership">
+<nl><![CDATA[De gebruiker <b>[userName]</b> (#[userId]) is al lid.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.already.cancelled">
+<nl><![CDATA[Dit lidmaatschap is al opgezegd.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.no.hash">
+<nl><![CDATA[De opzegging van dit lidmaatschap is nog niet aangevraagd.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.confirmManualCancel.hash.mismatch">
+<nl><![CDATA[De bevestigingscode voor deze opzegging is ongeldig.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.wrong.dates">
+<nl><![CDATA[#[id] - De begin- of einddatum heeft een ongeldige notatie.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.begin.after.end">
+<nl><![CDATA[#[id] - De begindatum mag niet na de einddatum liggen.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.no.email">
+<nl><![CDATA[Voor dit lid is geen e-mailadres geregistreerd. Er kan daarom geen e-mail worden verstuurd.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no.permission">
+<nl><![CDATA[Alleen het lid zelf kan het lidmaatschap opzeggen.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_system_uncancel">
+<nl><![CDATA[De opzegging van dit lidmaatschap kan niet worden ingetrokken.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.manualcancel.no_email_address">
+<nl><![CDATA[U kunt dit lidmaatschap niet opzeggen, omdat er geen geldig e-mailadres aan uw account is gekoppeld. Neem contact op met een beheerder.]]></nl>
+            </locale>
+            <locale name="exception.users.membershipuser.abortcancel.no_email_address">
+<nl><![CDATA[U kunt de opzegging van dit lidmaatschap niet intrekken, omdat er geen geldig e-mailadres aan uw account is gekoppeld. Neem contact op met een beheerder.]]></nl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_until_date">
+<nl><![CDATA[U bent lid sinds [addedDate]. Als u niet uiterlijk op [cancelUntilDate] opzegt, wordt uw lidmaatschap op [cycleEndDate] automatisch verlengd tot [nextCycleEndDate].]]></nl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cycle_cancel_anytime">
+<nl><![CDATA[U bent lid sinds [addedDate]. Als u niet opzegt, wordt uw lidmaatschap op [cycleEndDate] automatisch verlengd tot [nextCycleEndDate].]]></nl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.cancel_anytime">
+<nl><![CDATA[U bent lid sinds [addedDate] en kunt op elk moment opzeggen.]]></nl>
+            </locale>
+            <locale name="MembershipUser.cancel.info_text.period_of_notice_expired">
+<nl><![CDATA[De opzegtermijn voor de huidige periode ([cycleBeginDate] tot [cycleEndDate]) verstreek op [cancelUntilDate]. Uw lidmaatschap wordt daarom op [cycleEndDate] automatisch verlengd tot [nextCycleEndDate].]]></nl>
+            </locale>
+            <locale name="verification.cancel.success">
+<nl><![CDATA[Uw lidmaatschap is opgezegd. U krijgt een aparte e-mail ter bevestiging.]]></nl>
+            </locale>
+            <locale name="verification.cancel.error.general">
+<nl><![CDATA[Er is een fout opgetreden bij het opzeggen van uw lidmaatschap. Start de opzegging opnieuw of neem contact op met een beheerder.]]></nl>
+            </locale>
+            <locale name="verification.cancel.error.expired">
+<nl><![CDATA[De link voor het bevestigen van uw opzegging is verlopen. Start de opzegging opnieuw.]]></nl>
+            </locale>
+            <locale name="verification.cancel.error.already_cancelled">
+<nl><![CDATA[Dit lidmaatschap is al opgezegd.]]></nl>
+            </locale>
+            <locale name="verification.abortcancel.success.autoExtend">
+<nl><![CDATA[De opzegging van uw lidmaatschap "[membershipTitle]" is ingetrokken. Uw lidmaatschap wordt automatisch verlengd op [endDate].]]></nl>
+            </locale>
+            <locale name="verification.abortcancel.success.noAutoExtend">
+<nl><![CDATA[De opzegging van uw lidmaatschap "[membershipTitle]" is ingetrokken. Uw lidmaatschap loopt automatisch af op [endDate].]]></nl>
+            </locale>
+            <locale name="verification.abortcancel.error.general">
+<nl><![CDATA[Er is een fout opgetreden bij het intrekken van uw opzegging. Probeer het opnieuw of neem contact op met een beheerder.]]></nl>
+            </locale>
+            <locale name="verification.abortcancel.error.expired">
+<nl><![CDATA[De link voor het bevestigen van de intrekking is verlopen. Vraag de intrekking opnieuw aan.]]></nl>
+            </locale>
+            <locale name="verification.abortcancel.error.already_verified">
+<nl><![CDATA[De opzegging van het lidmaatschap is al ingetrokken.]]></nl>
+            </locale>
+            <locale name="history.misc.cancel_abort_unverified">
+<nl><![CDATA[De opzegging van het lidmaatschap is automatisch ingetrokken omdat de gebruiker deze niet heeft bevestigd.]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

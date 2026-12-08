@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.profile.userprofile.template.header">
+<de><![CDATA[Meine Mitgliedschaften]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembership">
+<de><![CDATA[Mitgliedschaft]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.template.headerMembershipData">
+<de><![CDATA[Details]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelAddedDate">
+<de><![CDATA[In Mitgliedschaft seit]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.autoExtend">
+<de><![CDATA[Autom. Verlängerung am]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.noAutoExtend">
+<de><![CDATA[Mitgliedschaft endet]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelEndDate.cancelled">
+<de><![CDATA[Endet am]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.endDate.infinite">
+<de><![CDATA[-]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.labelStatus">
+<de><![CDATA[Status]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.cancelled">
+<de><![CDATA[gekündigt]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.datatable.status.active">
+<de><![CDATA[aktiv]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.cancel.text">
+<de><![CDATA[Mitgliedschaft kündigen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.btn.abortcancel.text">
+<de><![CDATA[Kündigung zurückziehen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.title">
+<de><![CDATA[Informationen zur Vertragslaufzeit]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.text">
+<de><![CDATA[Vertragslaufzeit und Kündigung]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancel_info.btn_title">
+<de><![CDATA[Informationen zur Vertragslaufzeit]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.info" html="true">
+<de><![CDATA[Sind Sie sicher, dass Sie die Mitgliedschaft <b>[title]</b> kündigen wollen? Bitte beachten Sie, dass Ihre Mitgliedschaft dann zum <b>[endDate]</b> ausläuft. Bis dahin können Sie weiterhin alle Vorteile Ihrer Mitgliedschaft nutzen. Bis zum Ablaufdatum können Sie die Kündigung jederzeit zurückziehen.]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.text">
+<de><![CDATA[Kündigung der Mitgliedschaft "[title]"]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.title">
+<de><![CDATA[Mitgliedschaft kündigen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.cancel">
+<de><![CDATA[Abbrechen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.cancelconfirm.ok">
+<de><![CDATA[Mitgliedschaft kündigen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.info" html="true">
+<de><![CDATA[Sind Sie sicher, dass Sie die Kündigung Ihrer Mitgliedschaft <b>[title]</b> zurückziehen wollen? Dies kann u.U. zur Folge haben, dass regelmäßige Zahlungen weiterhin ausgeführt werden.]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.text">
+<de><![CDATA[Kündigung der Mitgliedschaft "[title]" zurückziehen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.title">
+<de><![CDATA[Mitgliedschafts-Kündigung zurückziehen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.cancel">
+<de><![CDATA[Abbrechen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.abortcancel.ok">
+<de><![CDATA[Kündigung zurückziehen]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.info.no.memberships">
+<de><![CDATA[Es sind z.Z. keine Mitgliedschaften in Ihrem Nutzerprofil vorhanden.]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.showcontent.title">
+<de><![CDATA[Mitgliedschaft "[title]"]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.cancel_confirm">
+<de><![CDATA[(Kündigung beantragt - Bitte Bestätigungslink in E-Mail anklicken)]]></de>
+            </locale>
+            <locale name="controls.profile.userprofile.status.modifier.abortcancel_confirm">
+<de><![CDATA[(Kündigung zurückgezogen - Bitte Bestätigungslink in E-Mail anklicken)]]></de>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

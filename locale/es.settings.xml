@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php,js">
+            <locale name="permission.quiqqer.memberships._header">
+<es><![CDATA[Membresías]]></es>
+            </locale>
+            <locale name="permission.quiqqer.memberships.mcp">
+<es><![CDATA[Puede utilizar membresías mediante MCP]]></es>
+            </locale>
+            <locale name="permission.quiqqer.memberships.create">
+<es><![CDATA[Puede crear nuevas membresías]]></es>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit">
+<es><![CDATA[Puede editar membresías (solo sus datos, no los miembros)]]></es>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit_users">
+<es><![CDATA[Puede gestionar miembros (añadir, editar y eliminar)]]></es>
+            </locale>
+            <locale name="permission.quiqqer.memberships.delete">
+<es><![CDATA[Puede eliminar membresías]]></es>
+            </locale>
+            <locale name="permission.quiqqer.memberships.force_edit">
+<es><![CDATA[Puede desbloquear y editar paneles de membresía que otro usuario esté editando]]></es>
+            </locale>
+            <locale name="settings.menu.title">
+<es><![CDATA[Membresías]]></es>
+            </locale>
+            <locale name="settings.category.title">
+<es><![CDATA[Configuración]]></es>
+            </locale>
+            <locale name="settings.membershipusers.title">
+<es><![CDATA[Membresías]]></es>
+            </locale>
+            <locale name="settings.extendMode.title">
+<es><![CDATA[Renovación de membresías para miembros activos]]></es>
+            </locale>
+            <locale name="settings.extendMode.description">
+<es><![CDATA[Determina cómo se amplía la duración de una membresía cuando se añade un usuario que ya es miembro activo.]]></es>
+            </locale>
+            <locale name="settings.extendMode.option.reset">
+<es><![CDATA[Restablecer las fechas de inicio y fin como si el usuario acabara de inscribirse]]></es>
+            </locale>
+            <locale name="settings.extendMode.option.prolong">
+<es><![CDATA[Ampliar la fecha de fin por la duración de la membresía]]></es>
+            </locale>
+            <locale name="settings.durationMode.title">
+<es><![CDATA[Precisión de la duración de las membresías]]></es>
+            </locale>
+            <locale name="settings.durationMode.description">
+<es><![CDATA[Determina con qué precisión se calcula la duración de las membresías. Con el cálculo <b>Exacto</b> también se pueden utilizar <b>minutos</b> y <b>horas</b>.]]></es>
+            </locale>
+            <locale name="settings.durationMode.option.day">
+<es><![CDATA[Por días (la duración se redondea al siguiente día completo)]]></es>
+            </locale>
+            <locale name="settings.durationMode.option.exact">
+<es><![CDATA[Exacto (la duración se calcula en segundos)]]></es>
+            </locale>
+            <locale name="settings.cancelDuration.title">
+<es><![CDATA[Validez del enlace de confirmación de baja]]></es>
+            </locale>
+            <locale name="settings.cancelDuration.description" html="true">
+<es><![CDATA[Determina cuánto tiempo es válido el enlace para confirmar la baja de una membresía. Se indica en <b>minutos</b>.]]></es>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.title">
+<es><![CDATA[Correo al renovar automáticamente]]></es>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.description">
+<es><![CDATA[Enviar un correo electrónico al usuario cuando la membresía se renueve automáticamente]]></es>
+            </locale>
+            <locale name="settings.sendManualExtendMail.title">
+<es><![CDATA[Correo al renovar manualmente]]></es>
+            </locale>
+            <locale name="settings.sendManualExtendMail.description">
+<es><![CDATA[Enviar un correo al usuario cuando la membresía se amplíe manualmente. Se considera una ampliación manual que un administrador cambie la fecha de fin o que se vuelva a añadir a un usuario que ya pertenece a la membresía.]]></es>
+            </locale>
+            <locale name="settings.linkWithContracts.title">
+<es><![CDATA[Vincular con contratos]]></es>
+            </locale>
+            <locale name="settings.linkWithContracts.description" html="true">
+<es><![CDATA[Las membresías creadas a partir del mismo pedido que un contrato se vinculan a ese contrato. Al dar de baja la membresía, el contrato también puede cancelarse, según la configuración del módulo de contratos. Del mismo modo, al cancelar un contrato, también se da de baja la membresía vinculada del usuario. Requiere tener instalado <b>quiqqer/contracts</b>.]]></es>
+            </locale>
+            <locale name="settings.cancelReminderDays.title">
+<es><![CDATA[Recordatorio de confirmación de baja tras X días]]></es>
+            </locale>
+            <locale name="settings.cancelReminderDays.description" html="true">
+<es><![CDATA[Número de <b>días</b> tras los cuales los miembros reciben un correo recordándoles las confirmaciones de baja pendientes. Cuando caduca el enlace de confirmación, la baja sigue sin confirmar.<br/><br/>El valor <b>0</b> significa que <b>no</b> se envía ningún recordatorio.]]></es>
+            </locale>
+            <locale name="settings.dateformat.title">
+<es><![CDATA[Formato de fecha]]></es>
+            </locale>
+            <locale name="settings.dateFormatShort.title">
+<es><![CDATA[Formato de fecha (corto)]]></es>
+            </locale>
+            <locale name="settings.dateFormatShort.description" html="true">
+<es><![CDATA[Formato corto utilizado en los mensajes al usuario cuando <b>Precisión de la duración de las membresías</b> está configurada como <b>Por días</b>.<br><br>Consulta los marcadores disponibles en <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></es>
+            </locale>
+            <locale name="settings.dateFormatLong.title">
+<es><![CDATA[Formato de fecha (largo)]]></es>
+            </locale>
+            <locale name="settings.dateFormatLong.description" html="true">
+<es><![CDATA[Formato largo utilizado en los mensajes al usuario cuando <b>Precisión de la duración de las membresías</b> está configurada como <b>Exacto</b>.<br><br>Consulta los marcadores disponibles en <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></es>
+            </locale>
+            <locale name="settings.products.title">
+<es><![CDATA[Productos]]></es>
+            </locale>
+            <locale name="settings.categoryId.title">
+<es><![CDATA[Categoría de productos para membresías]]></es>
+            </locale>
+            <locale name="settings.categoryId.description" html="true">
+<es><![CDATA[Categoría predeterminada para todos los productos creados automáticamente a partir de membresías.]]></es>
+            </locale>
+            <locale name="settings.viewDataMode.title">
+<es><![CDATA[Origen de la información mostrada al usuario]]></es>
+            </locale>
+            <locale name="settings.viewDataMode.description" html="true">
+<es><![CDATA[Determina el origen del <b>título</b>, la <b>descripción breve</b> y, si procede, la <b>descripción detallada</b> que se muestran al miembro en la parte pública del sitio.]]></es>
+            </locale>
+            <locale name="settings.viewDataMode.option.membership">
+<es><![CDATA[Membresía]]></es>
+            </locale>
+            <locale name="settings.viewDataMode.option.product">
+<es><![CDATA[Producto (si está vinculado; requiere quiqqer/products)]]></es>
+            </locale>
+            <locale name="settings.defaultMembershipId.title">
+<es><![CDATA[Membresía predeterminada]]></es>
+            </locale>
+            <locale name="settings.defaultMembershipId.description">
+<es><![CDATA[Membresía a la que se añaden automáticamente todos los usuarios del sistema. Los usuarios no pueden darse de baja de ella.]]></es>
+            </locale>
+            <locale name="settings.membershipFieldId.title">
+<es><![CDATA[Campo de producto para la membresía]]></es>
+            </locale>
+            <locale name="settings.membershipFieldId.description">
+<es><![CDATA[Define el campo de producto que se utiliza para vincular una membresía a un producto.]]></es>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

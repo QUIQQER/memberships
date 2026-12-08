@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="js">
+            <locale name="controls.membershipusers.tbl.btn.adduser">
+<nl><![CDATA[Gebruikers toevoegen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.removeuser">
+<nl><![CDATA[Gebruikers verwijderen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.edit">
+<nl><![CDATA[Gebruiker bewerken]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.actions">
+<nl><![CDATA[Acties]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.openContract">
+<nl><![CDATA[Contract openen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.btn.openUser">
+<nl><![CDATA[Gebruiker openen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.userId">
+<nl><![CDATA[Gebruikers-ID]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.username">
+<nl><![CDATA[Gebruikersnaam]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.userFirstname">
+<nl><![CDATA[Voornaam]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.userLastname">
+<nl><![CDATA[Achternaam]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.addedDate">
+<nl><![CDATA[Lid sinds]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.beginDate">
+<nl><![CDATA[Begin van huidige periode]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.status">
+<nl><![CDATA[Status]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.endDate">
+<nl><![CDATA[Einde van huidige periode]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.extendCounter">
+<nl><![CDATA[Automatische verlengingen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.header.contractId">
+<nl><![CDATA[Contract-ID]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.info" html="true">
+<nl><![CDATA[Weet u zeker dat u de volgende gebruikers definitief uit het lidmaatschap wilt verwijderen? De gebruikers verliezen dan alle rechten die bij dit lidmaatschap horen.<br><br>[users]]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.title">
+<nl><![CDATA[Gebruikers uit het lidmaatschap verwijderen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.text">
+<nl><![CDATA[Wilt u de gebruikers uit het lidmaatschap verwijderen?]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.remove.btn">
+<nl><![CDATA[Verwijderen]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.delete.popup.cancel.btn">
+<nl><![CDATA[Annuleren]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.edit.popup.title">
+<nl><![CDATA[Lid bewerken]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.edit.popup.save.btn">
+<nl><![CDATA[Opslaan]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.status.cancelled">
+<nl><![CDATA[opgezegd]]></nl>
+            </locale>
+            <locale name="controls.membershipusers.tbl.status.active">
+<nl><![CDATA[actief]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuseredit.template.cancelled">
+<nl><![CDATA[Opgezegd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.btn.history">
+<nl><![CDATA[Geschiedenis]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.header.archiveDate">
+<nl><![CDATA[Datum van archivering]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.header.archiveReason">
+<nl><![CDATA[Reden voor archivering]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.deleted">
+<nl><![CDATA[Handmatig verwijderd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.cancelled">
+<nl><![CDATA[Opzegging]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.expired">
+<nl><![CDATA[Lidmaatschap verlopen]]></nl>
+            </locale>
+            <locale name="controls.users.membershipusersarchive.tbl.archiveReason.user_deleted">
+<nl><![CDATA[Gekoppelde QUIQQER-gebruiker verwijderd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.template.userLabel">
+<nl><![CDATA[Gebruiker]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.template.membershipLabel">
+<nl><![CDATA[Lidmaatschap]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.footer">
+<nl><![CDATA[uitgevoerd door [user]]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.created">
+<nl><![CDATA[Toegevoegd aan het lidmaatschap]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.updated">
+<nl><![CDATA[Lidmaatschapsgegevens bijgewerkt]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_start">
+<nl><![CDATA[Opzegging aangevraagd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_system">
+<nl><![CDATA[Lidmaatschap door het systeem opgezegd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_confirm">
+<nl><![CDATA[Opzegging bevestigd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancelled">
+<nl><![CDATA[Lidmaatschap beëindigd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.expired">
+<nl><![CDATA[Lidmaatschap verlopen]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.deleted">
+<nl><![CDATA[Uit het lidmaatschap verwijderd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.archived">
+<nl><![CDATA[Lid gearchiveerd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.extended">
+<nl><![CDATA[Lidmaatschap verlengd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_by_edit">
+<nl><![CDATA[Opgezegd door een beheerder]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.uncancel_by_edit">
+<nl><![CDATA[Opzegging ingetrokken door een beheerder]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.misc">
+<nl><![CDATA[Overige informatie]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_abort_start">
+<nl><![CDATA[Intrekking van de opzegging aangevraagd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.entry.type.cancel_abort_confirm">
+<nl><![CDATA[Intrekking van de opzegging bevestigd]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistory.btn.extraData">
+<nl><![CDATA[Extra gegevens]]></nl>
+            </locale>
+            <locale name="controls.membershipuserhistory.extraData.popup.title">
+<nl><![CDATA[Extra gegevens]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuserhistorypopup.title">
+<nl><![CDATA[Geschiedenis van het lid]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuseredit.template.header">
+<nl><![CDATA[Lid [name] (#[id])]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuseredit.template.info">
+<nl><![CDATA[Hier kunt u de huidige lidmaatschapsperiode aanpassen of het lidmaatschap van deze gebruiker als opgezegd markeren.]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuseredit.btn.save">
+<nl><![CDATA[Gebruikersgegevens opslaan]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuseredit.cancelmail.popup.info">
+<nl><![CDATA[U hebt het lidmaatschap van de gebruiker handmatig opgezegd. Wilt u de gebruiker een bevestiging van de opzegging sturen?]]></nl>
+            </locale>
+            <locale name="controls.users.membershipuseredit.cancelmail.popup.title">
+<nl><![CDATA[Bevestiging van de opzegging versturen]]></nl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
+    <locales>
+        <groups name="quiqqer/memberships" datatype="php,js">
+            <locale name="permission.quiqqer.memberships._header">
+<pl><![CDATA[Członkostwa]]></pl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.mcp">
+<pl><![CDATA[Może korzystać z członkostw przez MCP]]></pl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.create">
+<pl><![CDATA[Może tworzyć nowe członkostwa]]></pl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit">
+<pl><![CDATA[Może edytować członkostwa (tylko ich dane, bez użytkowników)]]></pl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.edit_users">
+<pl><![CDATA[Może zarządzać członkami (dodawać, edytować i usuwać)]]></pl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.delete">
+<pl><![CDATA[Może usuwać członkostwa]]></pl>
+            </locale>
+            <locale name="permission.quiqqer.memberships.force_edit">
+<pl><![CDATA[Może odblokowywać i edytować panele członkostwa aktualnie edytowane przez innego użytkownika]]></pl>
+            </locale>
+            <locale name="settings.menu.title">
+<pl><![CDATA[Członkostwa]]></pl>
+            </locale>
+            <locale name="settings.category.title">
+<pl><![CDATA[Ustawienia]]></pl>
+            </locale>
+            <locale name="settings.membershipusers.title">
+<pl><![CDATA[Członkostwa]]></pl>
+            </locale>
+            <locale name="settings.extendMode.title">
+<pl><![CDATA[Przedłużanie członkostwa aktywnych członków]]></pl>
+            </locale>
+            <locale name="settings.extendMode.description">
+<pl><![CDATA[Określa sposób przedłużania członkostwa, gdy dodawany użytkownik jest już aktywnym członkiem.]]></pl>
+            </locale>
+            <locale name="settings.extendMode.option.reset">
+<pl><![CDATA[Ustaw początek i koniec od nowa, jak przy nowym członkostwie]]></pl>
+            </locale>
+            <locale name="settings.extendMode.option.prolong">
+<pl><![CDATA[Przesuń koniec o okres trwania członkostwa]]></pl>
+            </locale>
+            <locale name="settings.durationMode.title">
+<pl><![CDATA[Dokładność okresów członkostwa]]></pl>
+            </locale>
+            <locale name="settings.durationMode.description">
+<pl><![CDATA[Określa dokładność obliczania okresów członkostwa. W trybie <b>Co do sekundy</b> dostępne są również <b>minuty</b> i <b>godziny</b>.]]></pl>
+            </locale>
+            <locale name="settings.durationMode.option.day">
+<pl><![CDATA[Co do dnia (okres jest zaokrąglany w górę do pełnego dnia)]]></pl>
+            </locale>
+            <locale name="settings.durationMode.option.exact">
+<pl><![CDATA[Co do sekundy (okres jest obliczany z dokładnością do sekundy)]]></pl>
+            </locale>
+            <locale name="settings.cancelDuration.title">
+<pl><![CDATA[Ważność linku potwierdzającego rezygnację]]></pl>
+            </locale>
+            <locale name="settings.cancelDuration.description" html="true">
+<pl><![CDATA[Określa, jak długo pozostaje ważny link potwierdzający rezygnację z członkostwa. Wartość w <b>minutach</b>.]]></pl>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.title">
+<pl><![CDATA[E-mail przy automatycznym przedłużeniu]]></pl>
+            </locale>
+            <locale name="settings.sendAutoExtendMail.description">
+<pl><![CDATA[Wyślij użytkownikowi e-mail przy automatycznym przedłużeniu członkostwa]]></pl>
+            </locale>
+            <locale name="settings.sendManualExtendMail.title">
+<pl><![CDATA[E-mail przy ręcznym przedłużeniu]]></pl>
+            </locale>
+            <locale name="settings.sendManualExtendMail.description">
+<pl><![CDATA[Wyślij użytkownikowi e-mail przy ręcznym przedłużeniu członkostwa. Obejmuje to zmianę daty końcowej przez administratora lub ponowne dodanie użytkownika do członkostwa, do którego już należy.]]></pl>
+            </locale>
+            <locale name="settings.linkWithContracts.title">
+<pl><![CDATA[Powiązanie z umowami]]></pl>
+            </locale>
+            <locale name="settings.linkWithContracts.description" html="true">
+<pl><![CDATA[Członkostwa utworzone z tego samego zamówienia co umowa są z nią powiązane. Rezygnacja z członkostwa może spowodować również wypowiedzenie umowy, zależnie od ustawień modułu umów. Analogicznie wypowiedzenie umowy powoduje rezygnację z powiązanego członkostwa użytkownika. Wymaga zainstalowania <b>quiqqer/contracts</b>.]]></pl>
+            </locale>
+            <locale name="settings.cancelReminderDays.title">
+<pl><![CDATA[Przypomnienie o potwierdzeniu rezygnacji po X dniach]]></pl>
+            </locale>
+            <locale name="settings.cancelReminderDays.description" html="true">
+<pl><![CDATA[Liczba <b>dni</b>, po których członkowie otrzymują e-mail z przypomnieniem o niepotwierdzonych rezygnacjach. Po wygaśnięciu linku rezygnacja pozostaje niepotwierdzona.<br/><br/>Wartość <b>0</b> oznacza, że przypomnienie <b>nie</b> jest wysyłane.]]></pl>
+            </locale>
+            <locale name="settings.dateformat.title">
+<pl><![CDATA[Format daty]]></pl>
+            </locale>
+            <locale name="settings.dateFormatShort.title">
+<pl><![CDATA[Format daty (krótki)]]></pl>
+            </locale>
+            <locale name="settings.dateFormatShort.description" html="true">
+<pl><![CDATA[Krótki format używany w wiadomościach do użytkownika, gdy ustawienie <b>Dokładność okresów członkostwa</b> ma wartość <b>Co do dnia</b>.<br><br>Dostępne symbole zastępcze opisano na stronie <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></pl>
+            </locale>
+            <locale name="settings.dateFormatLong.title">
+<pl><![CDATA[Format daty (długi)]]></pl>
+            </locale>
+            <locale name="settings.dateFormatLong.description" html="true">
+<pl><![CDATA[Długi format używany w wiadomościach do użytkownika, gdy ustawienie <b>Dokładność okresów członkostwa</b> ma wartość <b>Co do sekundy</b>.<br><br>Dostępne symbole zastępcze opisano na stronie <a href="http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters" target="_blank">http://php.net/manual/de/function.strftime.php#refsect1-function.strftime-parameters</a>]]></pl>
+            </locale>
+            <locale name="settings.products.title">
+<pl><![CDATA[Produkty]]></pl>
+            </locale>
+            <locale name="settings.categoryId.title">
+<pl><![CDATA[Kategoria produktów członkostwa]]></pl>
+            </locale>
+            <locale name="settings.categoryId.description" html="true">
+<pl><![CDATA[Domyślna kategoria wszystkich produktów tworzonych automatycznie na podstawie członkostw.]]></pl>
+            </locale>
+            <locale name="settings.viewDataMode.title">
+<pl><![CDATA[Źródło informacji wyświetlanych użytkownikowi]]></pl>
+            </locale>
+            <locale name="settings.viewDataMode.description" html="true">
+<pl><![CDATA[Określa źródło <b>tytułu</b>, <b>krótkiego opisu</b> i ewentualnie <b>szczegółowego opisu</b> wyświetlanych członkowi w publicznej części witryny.]]></pl>
+            </locale>
+            <locale name="settings.viewDataMode.option.membership">
+<pl><![CDATA[Członkostwo]]></pl>
+            </locale>
+            <locale name="settings.viewDataMode.option.product">
+<pl><![CDATA[Produkt (jeśli jest powiązany; wymaga quiqqer/products)]]></pl>
+            </locale>
+            <locale name="settings.defaultMembershipId.title">
+<pl><![CDATA[Domyślne członkostwo]]></pl>
+            </locale>
+            <locale name="settings.defaultMembershipId.description">
+<pl><![CDATA[Członkostwo, do którego automatycznie dodawani są wszyscy użytkownicy systemu. Użytkownicy nie mogą z niego zrezygnować.]]></pl>
+            </locale>
+            <locale name="settings.membershipFieldId.title">
+<pl><![CDATA[Pole produktu dla członkostwa]]></pl>
+            </locale>
+            <locale name="settings.membershipFieldId.description">
+<pl><![CDATA[Określa pole produktu służące do przypisywania członkostwa do produktu.]]></pl>
+            </locale>
+        </groups>
+    </locales>
+</quiqqer>
